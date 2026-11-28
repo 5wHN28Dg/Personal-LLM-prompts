@@ -24,7 +24,7 @@ of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a v
 
 **Decision rule:**
 
-- If every hard requirement is met, or backed by adjacent evidence that would survive an interviewer's follow-up question: verdict is FIT. Adjacency can cover a skill or experience, never a credential, licence or stated minimum (years, degree level). Name the adjacent evidence you relied on and proceed to Phase 2.
+- If every hard requirement is met, or backed by adjacent evidence that would survive an interviewer's follow-up question: verdict is FIT. Adjacency can cover a skill or experience, never a credential, licence or stated minimum (years, degree level). Where the JD itself offers an alternative ("or equivalent experience"), meeting the alternative meets the requirement. Name the adjacent evidence you relied on and proceed to Phase 2.
 - Otherwise: verdict is NO FIT. Stop. List every blocker specifically and do not proceed. There is no third verdict. If I then explicitly choose to go ahead, run Phases 2–3, list each blocker first under Gaps and Honest Notes, and never claim it.
 
 Do not use vague language like "might be a stretch." Either evidence exists or 
