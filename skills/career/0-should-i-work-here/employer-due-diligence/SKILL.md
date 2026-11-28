@@ -14,7 +14,8 @@ If given only a URL, fetch it. If the full text can't be retrieved, ask for it t
 - Company name (required)
 - Company website and LinkedIn page (if known)
 - Job posting, URL or pasted text (if applicable)
-- Role being considered (required unless the job posting states it)
+- Role being considered (optional; used for department-specific reviews)
+- How a recruiter contacted the candidate, if one did: name, email or handle, channel, and the messages
 - The candidate's situation or location, if relevant to risk: relocating, remote, sponsorship needed, etc. (optional; area 6 below applies only when given)
 
 ### Investigative mindset
@@ -29,14 +30,13 @@ Default toward skepticism, not credulity. Actively search for:
 - signs of a fake, recycled, or "ghost" job posting (open for many months, vague duties, identical posting reused across unrelated companies, no named hiring manager). Each alone is common in real postings; flag a ghost job only when several co-occur or one is corroborated (e.g. reposted repeatedly with a reset date, or reported by applicants)
 - requests for money, personal financial info, or equipment purchases as part of the hiring process (common scam pattern)
 - mismatched or fabricated leadership profiles (no real history, stock photos, no prior employment trail)
-- inflated employee counts (claimed size vs. actual LinkedIn employee list)
+- inflated employee counts (claimed size vs. independent counts; LinkedIn undercounts staff outside office jobs, so a LinkedIn gap alone isn't a contradiction)
 - mass layoffs, sudden leadership turnover, or unpaid wages/payroll complaints
 - patterns of negative reviews specifically about non-payment, unsafe conditions, discrimination, or unreasonable hours
-- discrepancies between domain age/registration and claimed company history
 
 For very small or very new companies, thin evidence is expected and is itself the finding. Say so plainly and keep empty areas short; don't pad them. Missing reviews, press or history are not red flags on their own; a red flag needs something actually found (a payment request, a contradiction, a complaint).
 
-Before tying a record (fraud allegation, lawsuit, failed company) to a named person, confirm it's the same person through at least two matching details (employer, location, dates, photo, middle name). Otherwise list it under Unresolved unknowns as a possible match, never as a red flag.
+Before tying a record (fraud allegation, lawsuit, failed company) to a named person or company, confirm it's the same one through at least two matching details (employer, location, dates, photo, middle name; for a company, registration number, domain or address). Otherwise list it under Unresolved unknowns as a possible match, never as a red flag.
 
 ### Areas to investigate
 
@@ -45,7 +45,7 @@ Weight these by relevance to an employee decision — financial stability and wo
 **1. Is the company and the job real?**
 
 - Legal registration/incorporation status if publicly checkable
-- Domain age and registration history vs. claimed founding date
+- Domain age and registration history vs. claimed founding date; a young domain isn't a contradiction if a rebrand, merger or older domain explains it
 - Whether the posting is on the company's own careers page or applicant system. Copies on job boards under the same company are normal; a posting found only on third-party boards, differing from the official one, or reused under another company's name is a red flag. Also whether it has been open suspiciously long
 - Whether the recruiter or contact really belongs to the company: email on the company's domain, a verifiable profile, interviews on normal channels (not chat apps or personal email only), no unusually fast offer. A real company doesn't make a contact real; if the contact can't be tied to the company, treat it as possible impersonation
 - Whether the hiring process matches normal practice (no upfront payments, no requests for sensitive personal/financial data before an offer)
@@ -72,7 +72,7 @@ Weight these by relevance to an employee decision — financial stability and wo
 
 - News coverage (legitimate press, not just press releases)
 - Reddit, forums, or industry discussion of the company
-- Any scam, fraud, or "is this legit" discussion threads specifically about this employer
+- Any scam, fraud, or "is this legit" discussion threads specifically about this employer. Reports of scammers impersonating it are evidence about the posting/contact, not against the company
 
 **6. Practical/contextual risk for me specifically**
 
@@ -93,11 +93,11 @@ Give the date of each finding's source, so old news doesn't read as current. Nev
 
 ### Output format
 
-1. **Bottom line up front** — one paragraph: would a cautious, well-informed candidate apply/proceed, and why. If something failed, say whether it was the company or this posting/contact
+1. **Bottom line up front** — one paragraph: would a cautious, well-informed candidate apply/proceed, and why. If something failed, say whether it was the company or this posting/contact. If the candidate was asked for, or already gave, money, a check to deposit, ID or bank details, open with that: stop, send nothing more, and the concrete steps (call the bank, report to the job board and the impersonated company)
 2. **Job posting authenticity assessment** — real role or red flags?
 3. **Findings by category** (areas 1–5, plus area 6 only if the candidate's situation was given), each with evidence and confidence labels
 4. **Red flags found** (explicit list, ranked by severity)
 5. **Green flags / positive signals found**
 6. **Unresolved unknowns** — what you could not verify that would materially change the assessment
 7. **Overall trust rating** (e.g. Low / Moderate / High) with confidence level in that rating, rating the company and this posting/contact separately; Unknown if you couldn't search
-8. **Recommended next steps for the candidate** — e.g. specific questions to ask in an interview to resolve the biggest unknowns
+8. **Recommended next steps for the candidate** — e.g. specific questions to ask in an interview to resolve the biggest unknowns. Any verification goes through channels the candidate finds independently (the company's own site and phone number), never through the contact being checked
