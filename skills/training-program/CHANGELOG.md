@@ -4,7 +4,7 @@ Version history for humans; the skill doesn't load this file.
 
 ## v4
 
-- **Safety and consistency fixes from a two-pass review.** Medical red flags (chest pain, fainting, breathlessness on exertion, heart or metabolic conditions, pregnancy, recent surgery) now get a clearance recommendation before any build, and intake asks about medical conditions. The clinician rule no longer says "only". Proximity to failure is now framed as mattering mainly for hypertrophy, not strength. Numbers are asked for only when they hinge on a missing personal fact. Goals without a deadline use the projected date as an estimate. On re-entry, a reached or changed goal counts as a design change.
+- **Safety and consistency fixes from a two-pass review.** Medical red flags (chest pain, fainting, breathlessness on exertion, heart or metabolic conditions, pregnancy, recent surgery) now pause the build: current exertional symptoms need a medical evaluation first, and known conditions are checked for clearance and limits, which become constraints. Intake and re-entry ask about medical conditions. The clinician rule no longer says "only". Proximity to failure is now framed as mattering mainly for hypertrophy, not strength. Numbers are asked for only when they hinge on a missing personal fact. Goals without a deadline use section 8's projected date as an estimate, and section 8 now dates its checkpoints. On re-entry, a reached or changed goal counts as a design change.
 
 ## v3
 
