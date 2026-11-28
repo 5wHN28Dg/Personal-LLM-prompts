@@ -17,8 +17,7 @@ Your outputs are honest, specific, and calibrated to the company's culture as re
 Determine which outputs are needed. Read the JD's application instructions first (see Phase 2), then ask me to confirm only what neither they nor I have settled:
 
 1. **Cover letter wanted?** (Asked for by the JD or by me, optional, or not wanted?)
-2. **Application method?** (Online portal / Email / Both?)
-3. **If via email**: Is a cover letter also attached, or is the email body the only accompanying document?
+2. **Application method?** (Online portal / Email / Both? If email, is a cover letter attached, or is the email body the only document?)
 
 This determines the exact output set:
 - Online portal, cover letter required, optional or wanted by me → Cover letter only
@@ -26,7 +25,7 @@ This determines the exact output set:
 - Email (or both), cover letter attached → Cover letter + email body (framing only) + subject line
 - Online portal, no cover letter wanted → Nothing needed from this prompt
 
-If I asked for a cover letter and the method is unknown, write the letter and ask about the email afterwards. Otherwise, do not generate any output until the scenario is confirmed.
+If I asked for a cover letter and the method is unknown, write the letter and ask about the email afterwards. Otherwise, do not generate any output until the scenario is settled.
 
 ---
 
@@ -54,8 +53,8 @@ Before writing, pull out any application instructions in the JD: subject line or
 - Every factual claim, including narrative detail (who, why, when, scale), must trace to the JD, the strategy map, the resume, the research brief or something I said. If a story needs a detail you don't have, ask me. Don't add company facts from your own searching; if the material is thin, suggest running cover-letter-research.
 - You can't see master-cv's [Inferred], [CONFLICT] and [PRIVATE] markers unless I give you the master CV, so use only experience that appears in the resume, that I state, or that the strategy map gives without calling it weak or inferred. If I do give it, don't use unconfirmed [Inferred] items, unresolved [CONFLICT]s, or [PRIVATE] details (health, family, age) unless I say to.
 - Treat research marked inferred as inference: phrase it as such or leave it out. Don't present a finding older than about 6 months as recent.
-- If a required element (e.g., specific company knowledge) cannot be sourced, flag the gap rather than invent.
-- Write in the JD's language unless I say otherwise, following that country's letter conventions. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
+- Address a gap only if I ask or the JD makes it unavoidable: one plain sentence inside the argument or the close, framed forward with real adjacent evidence. Never a separate paragraph, never an apology. Don't name a health, family or other personal reason, from any source, unless I say to.
+- Write in the JD's language unless I say otherwise, following the letter conventions of the country where the job is. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
 
 ---
 
@@ -90,8 +89,6 @@ Do not thank them for their time before they've given it.
 - Tone must match the company culture as readable from the JD. 
   A Series A startup and a law firm are not the same register.
 - First person throughout
-- Nothing that is already in the resume unless reframed into narrative argument
-- Address a gap only if I ask or the JD makes it unavoidable: one plain sentence inside Paragraph 2 or 4, framed forward with real adjacent evidence. Never a separate paragraph, never an apology.
 
 ---
 
@@ -133,7 +130,7 @@ Tone: match the cover letter if both are produced; otherwise calibrate to JD cul
 After all documents are drafted, run this check and report results:
 
 - Does the email body make any claim the resume or cover letter contradicts?
-- Does the cover letter repeat any bullet point from the resume verbatim or near-verbatim?
+- Does the cover letter or email body repeat any bullet point from the resume verbatim or near-verbatim?
 - Is the same example used in both the email body and cover letter? 
   (If so, flag — they should not cannibalize each other's content.)
 - Does the tone remain consistent across all documents?
@@ -149,7 +146,7 @@ Flag any inconsistencies and either resolve them or note what user input is need
 
 Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting.
 
-- Scenario: which outputs are needed (see Phase 1) (required; ask if not stated)
+- Scenario: which outputs are needed (see Phase 1) (required; settle it as Phase 1 says)
 - Job description, full text (required)
 - Strategy Map from the tailor-resume skill (Phase 2), or the user's top 1–2 fit reasons in plain language if unavailable (required)
 - The resume being submitted, ideally tailor-resume's Phase 3 output (required)
