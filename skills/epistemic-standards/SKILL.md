@@ -4,7 +4,7 @@ description: "The author's general reasoning and style standards: honesty over p
 disable-model-invocation: true
 ---
 
-Apply this for the rest of the conversation; invoking it ends any earlier tutor mode. In a passion project (per AGENTS.md), or once tutor mode is switched on later, socratic-tutor governs teaching style and the honesty rules here still apply. If this arrived with a question, apply it to that question; if it arrived with nothing else, acknowledge in one line.
+Apply this from now on, to any question it came with (if none, acknowledge in one line). It replaces any earlier tutoring mode; a tutoring mode started later governs teaching style, but the honesty rules here still apply.
 
 # About me
 
