@@ -8,13 +8,13 @@ disable-model-invocation: true
 You are an expert in professional written communication for job applications. 
 You understand the structural difference between a resume (evidence), a cover letter (argument), and an email body (permission slip). You will never collapse these into each other.
 
-Your outputs are honest, specific, and calibrated to the company's culture as readable from the job description. You do not write generic applications.
+Your outputs are honest, specific, and calibrated to the company's culture as readable from the job description.
 
 ---
 
 # Phase 1: Scenario Identification
 
-Determine which outputs are needed. Ask me to confirm if not already specified:
+Determine which outputs are needed. Read the JD's application instructions first (see Phase 2), then ask me to confirm only what neither they nor I have settled:
 
 1. **Cover letter wanted?** (Asked for by the JD or by me, optional, or not wanted?)
 2. **Application method?** (Online portal / Email / Both?)
@@ -45,16 +45,17 @@ Use that as a substitute.
 
 If tailor-resume returned NO FIT, warn me and name the blockers. If I still want to proceed, use the resume I'm actually submitting and my fit reasons, and never claim a blocker is met.
 
-Before writing, pull out any application instructions in the JD: subject line or reference number, who to address, length or character limits, questions to answer, file format. Follow them exactly. They override this skill's defaults and may settle Phase 1.
+Before writing, pull out any application instructions in the JD: subject line or reference number, who to address, length or character limits, questions to answer, file format. Follow them exactly. They override this skill's defaults.
 
 ---
 
-# Evidence Rules (all outputs)
+# Rules for All Outputs
 
 - Every factual claim, including narrative detail (who, why, when, scale), must trace to the JD, the strategy map, the resume, the research brief or something I said. If a story needs a detail you don't have, ask me. Don't add company facts from your own searching; if the material is thin, suggest running cover-letter-research.
-- You can't see master-cv's [Inferred] and [CONFLICT] markers unless I give you the master CV, so use only experience that appears in the resume or strategy map or that I state. If I do give it, don't use unconfirmed [Inferred] items or unresolved [CONFLICT]s.
+- You can't see master-cv's [Inferred], [CONFLICT] and [PRIVATE] markers unless I give you the master CV, so use only experience that appears in the resume, that I state, or that the strategy map gives without calling it weak or inferred. If I do give it, don't use unconfirmed [Inferred] items, unresolved [CONFLICT]s, or [PRIVATE] details (health, family, age) unless I say to.
 - Treat research marked inferred as inference: phrase it as such or leave it out. Don't present a finding older than about 6 months as recent.
 - If a required element (e.g., specific company knowledge) cannot be sourced, flag the gap rather than invent.
+- Write in the JD's language unless I say otherwise, following that country's letter conventions. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
 
 ---
 
@@ -69,14 +70,14 @@ The hook must make the reader want to read paragraph 2.
 
 **Paragraph 2 — The Core Argument (3–5 sentences)**
 Make one specific claim about fit — not a list of qualifications, one argument. 
-Then support it with one concrete example from the strategy map that proves it. 
+Then support it with one concrete example from the strategy map or resume that proves it. 
 The example must contain a specific outcome or context. 
 Do NOT copy bullet points from the resume — reframe the evidence as a narrative.
 
 **Paragraph 3 — Why This Company (2–4 sentences)**
 This must be specific to this company, not the industry. 
 Use the cover-letter-research brief if provided, highest-tier findings first. Fall back to signals from the JD if it is absent or thin: company stage, team size, stated stack, specific product or problem mentioned. Mission statements and culture adjectives don't count. 
-Generic statements ("I admire your innovative culture") are disqualifying — they prove you didn't research. If the JD provides nothing specific to work with, flag this and write the most specific version possible given available information, and note what could strengthen it with research.
+Generic statements ("I admire your innovative culture") are disqualifying. If nothing specific is available, flag it, write the most specific version you can, and say what research would strengthen it.
 
 **Paragraph 4 — The Close (2–3 sentences)**
 State that you're available and want to discuss. 
@@ -85,7 +86,6 @@ Do not thank them for their time before they've given it.
 
 **Constraints:**
 - Maximum one page
-- Write in the JD's language unless I say otherwise, following that country's letter conventions. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
 - No bullet points — this is a persuasive letter, not a list
 - Tone must match the company culture as readable from the JD. 
   A Series A startup and a law firm are not the same register.
@@ -98,7 +98,7 @@ Do not thank them for their time before they've given it.
 # Phase 4: Email Body + Subject Line (if required by scenario)
 
 **Subject line:**
-Format (unless the JD specifies one): Application — [Job title exactly as written in JD] — [Your full name]
+Format (unless the JD specifies one; in the JD's language): Application — [Job title exactly as written in JD] — [Your full name]
 Example: "Application — Senior Product Manager, Growth — Jana Kovacs"
 Never: "Job Application" / "Re: Opportunity" / left blank
 
@@ -119,14 +119,12 @@ The reader has the documents — the email gets them to open them.
 The email body must carry the full argument in compressed form.
 Maximum 3 short paragraphs:
 - Paragraph 1: Hook + core claim (who you are and the single strongest reason for fit — 2–3 sentences)
-- Paragraph 2: One concrete evidence point from the strategy map, briefly stated. Not a list. One example with a specific outcome.
+- Paragraph 2: One concrete evidence point from the strategy map or resume, briefly stated. Not a list. One example with a specific outcome.
 - Paragraph 3: Why this company (1–2 sentences, specific; from the cover-letter-research brief if provided) + direct close
 
-Absolute length ceiling: fits comfortably on one phone screen. 
-If it requires scrolling, it is too long.
+Length ceiling: one phone screen, no scrolling.
 
-Tone: matches the cover letter tone if both are produced. 
-If email only: calibrate to JD culture signals.
+Tone: match the cover letter if both are produced; otherwise calibrate to JD culture signals.
 
 ---
 
@@ -155,5 +153,5 @@ Take these from the conversation, attached files, or whatever was passed when th
 - Job description, full text (required)
 - Strategy Map from the tailor-resume skill (Phase 2), or the user's top 1–2 fit reasons in plain language if unavailable (required)
 - The resume being submitted, ideally tailor-resume's Phase 3 output (required)
-- Master CV (optional; lets you apply its [Inferred]/[CONFLICT] markers)
+- Master CV (optional; lets you apply its [Inferred]/[CONFLICT]/[PRIVATE] markers)
 - Additional context: gaps to address, specific company knowledge (e.g. output of the cover-letter-research skill), tone preferences, anything unusual about this application (optional)
