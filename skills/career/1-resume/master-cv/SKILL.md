@@ -20,7 +20,7 @@ Before extracting anything, read all provided materials and audit them for confl
 
 **Conflicts**: the same experience, date, or fact described differently across sources. Flag it [CONFLICT — NEEDS USER RESOLUTION]; do not silently pick one version.
 
-**Gaps**: missing end dates (including a "Present" in an older source that the newest source doesn't confirm), no quantification, vague outcomes, unexplained breaks of more than about 3 months between roles or studies, or since the last one ended. Flag each [GAP — USER INPUT NEEDED].
+**Gaps**: missing end dates (including a "Present" that no recent source or chat statement confirms), no quantification, vague outcomes, unexplained breaks of more than about 3 months between roles or studies, or since the last one ended. Flag each [GAP — USER INPUT NEEDED].
 
 Then carry on through Phase 4 in the same reply. Don't wait for answers: open items stay flagged.
 
