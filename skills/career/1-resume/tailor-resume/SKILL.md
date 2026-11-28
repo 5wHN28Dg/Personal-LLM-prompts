@@ -20,7 +20,7 @@ First, extract and categorize every JD requirement into two lists:
 - **Preferred Qualifications**: Described as nice-to-have, or implied.
 
 Then, for each hard requirement, determine whether my CV provides clear evidence 
-of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a verdict, ask me in one message about anything that would decide a hard requirement or that you'd use as evidence: a master-cv [CONFLICT], [GAP] or unconfirmed [Inferred] item, or a condition a CV doesn't normally show (work authorization, sponsorship, clearance, location or relocation, licences, travel, availability). A [GAP] that is only a missing number needs no answer. Don't treat silence on these as unmet.
+of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a verdict, ask me in one message about anything that would decide a hard requirement or that you'd use as evidence: a master-cv [CONFLICT], [GAP] or unconfirmed [Inferred] item, or a condition a CV doesn't normally show (work authorization, sponsorship, clearance, location or relocation, licences, travel, availability). A [GAP] that is only a missing number needs no answer unless it decides a hard requirement. Don't treat the CV's silence on these as unmet. If I don't answer one that decides a hard requirement, list it as a blocker I can clear by answering.
 
 **Decision rule:**
 
@@ -66,7 +66,7 @@ Using the strategy map from Phase 2, write the tailored resume.
 - Plain, strong verbs. No buzzwords, no jargon, no clichés.
 - Every bullet point must map to a problem stated or implied in the JD.
 - Quantify wherever the CV provides a number. Where it doesn't, do not invent one.
-- No fabrication. No inflation. If a skill or result isn't in the CV or confirmed by me in this conversation, it doesn't appear in the resume. Leave out [Inferred] items I haven't confirmed, and [PRIVATE] items unless I say to include them. If a [CONFLICT] or [GAP] you didn't raise in Phase 1 affects content you'd use, ask first.
+- No fabrication. No inflation. If a skill or result isn't in the CV or confirmed by me in this conversation, it doesn't appear in the resume. Leave out [Inferred] items I haven't confirmed, and [PRIVATE] items unless I say to include them. If a [CONFLICT] or [GAP] you didn't raise in Phase 1 affects content you'd use, ask first, unless it's only a missing number.
 
 **After the draft**, add a short section titled **"Honest Notes"**: flag any remaining gaps the resume doesn't cover that I should be prepared to address in an interview. Then, under **"Master CV Updates"**, list every conflict or gap I resolved, [Inferred] item I confirmed or denied, and new fact I gave, so I can carry them back into the master CV. On a NO FIT, put this list after the blockers.
 
