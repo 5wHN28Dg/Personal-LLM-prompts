@@ -50,7 +50,7 @@ The feature must be available in every browser the app claims to support, or hav
 
 The feature must be standardized or on a standards track. Vendor-specific APIs behind flags are not platform-provided. Origin trials are a preview, not a guarantee. The question is not "does this work in the newest Chrome" but "will this work in the browsers my users actually have, for the next several years."
 
-The library must not ship its own rendering engine or virtual DOM that duplicates what the browser already does. React ships a runtime and a reconciliation layer. Preact ships a smaller one. Svelte compiles away at build time. These are different tradeoffs, and the runtime cost is paid on every first visit. A UI framework is not automatically forbidden, but it is not platform-provided either. It is a dependency that needs justification, and the justification is specific: the browser does not provide efficient state-to-DOM binding at scale, and writing that yourself is a security-sensitive job (see "A cost this policy imposes" below).
+The library must not ship its own rendering engine or virtual DOM that duplicates what the browser already does. React ships a runtime and a reconciliation layer. Preact ships a smaller one. Svelte compiles most of it away at build time and ships a small runtime. These are different tradeoffs, and the runtime cost is paid on every first visit. A UI framework is not automatically forbidden, but it is not platform-provided either. It is a dependency that needs justification, and the justification is specific: the browser does not provide efficient state-to-DOM binding at scale, and writing that yourself is a security-sensitive job (see "A cost this policy imposes" below).
 
 Vendor guidance has a churn rate, and you should weigh it. React was the answer. Then Next.js was the answer. Then Server Components were the answer. Then whatever the current recommendation is. Treat framework guidance the way the native document treats platform vendor guidance: as a signal that may be replaced within a few years, and price that risk into the decision.
 
@@ -95,7 +95,7 @@ Before selecting a framework or a bundler, construct a capability matrix for eac
 | Container queries      | Yes                  | Yes                  | Yes             | Feature-detect for older versions |
 | Storage (IndexedDB)    | Yes                  | Yes                  | Yes             |                                   |
 | Service Workers        | Yes                  | Yes                  | Yes             | Feature-detect for older versions |
-| WebGPU                 | Yes                  | Partial              | Partial         | Fallback required                 |
+| WebGPU                 | Yes                  | Yes                  | Partial         | Safari 26+; fallback required     |
 
 Do not choose the framework, the bundler, or the deployment model until this matrix exists.
 
@@ -131,7 +131,7 @@ Before adding a dependency, ask:
 
 What is the transitive dependency count? Install it on a branch with `--ignore-scripts`, so its install scripts don't run before you've vetted it, and compare `npm ls --all` before and after, or use a bundle analysis tool. A library with 50 transitive dependencies is not a library. It is a small civilization.
 
-Is it maintained? Look at the release history, the issue tracker, the open pull requests, the number of active maintainers. A package with one maintainer who has not committed in two years is a liability.
+Is it maintained? Look at the release history, the issue tracker, the open pull requests, the number of active maintainers. A package with one maintainer who has not committed in two years is a warning sign.
 
 Does it have a security response history? Check for past CVEs, how quickly they were addressed, and whether the maintainers have a stated security policy.
 
@@ -139,7 +139,7 @@ What is the license? MIT and Apache 2.0 are safe defaults. GPL and AGPL have dis
 
 Could you write the missing functionality yourself in fewer bytes than the dependency tree costs? This is the question the native document calls "is a small custom implementation maintainable." On the web the answer is often yes, because the platform provides so much and the library often wraps a thin layer around it.
 
-If the answers to these questions are not clearly positive, do not add the dependency. The cost of a small custom implementation is almost always less than the cost of a transitive tree you did not audit.
+If the answers are not clearly positive, weigh the warnings against the package's size and security exposure. For a small piece that isn't security-sensitive, custom code is often cheaper than a transitive tree you did not audit. Never hand-roll a parser for a standard format or your own cryptography.
 
 ## The framework question
 
@@ -153,9 +153,9 @@ For a small interactive widget or a progressive enhancement on an existing page,
 
 For a real application with client-side state, routing, and a user session, a framework like React, Vue, Svelte, or Solid is a legitimate choice. Pick the one the team knows. The differences between them matter less than the differences between using one and not using one, and the runtime cost of all of them is comparable in the same order of magnitude.
 
-For an application that needs server rendering, routing, data fetching, and a build pipeline, a meta-framework like Next.js, Nuxt, SvelteKit, Remix, or Astro is often the right answer. These bundle a lot, and the justification is that they replace a lot of custom code you would otherwise write yourself.
+For an application that needs server rendering, routing, data fetching, and a build pipeline, a meta-framework like Next.js, Nuxt, SvelteKit, React Router (framework mode, formerly Remix), or Astro is often the right answer. These bundle a lot, and the justification is that they replace a lot of custom code you would otherwise write yourself.
 
-The key distinction is whether the framework ships a runtime. Svelte compiles away and ships almost nothing. React ships a runtime that runs on every page load. Preact ships a smaller one. Solid compiles differently. These are different tradeoffs, and the tradeoff matters more on the web than on native because it is paid on every visit.
+The key distinction is how much runtime the framework ships. Svelte compiles most of the work away and ships a small runtime. React ships a runtime that runs on every page load. Preact ships a smaller one. Solid compiles differently. These are different tradeoffs, and the tradeoff matters more on the web than on native because it is paid on every visit.
 
 The honest conclusion: for anything with meaningful client-side state, a framework is the expected endpoint. The browser provides declarative state management in the sense of custom elements and the platform's rendering model, but it does not provide efficient state-to-UI binding at scale, and writing that yourself is a security-sensitive job (see below). The framework question is not whether to use one, but which one and how much runtime you accept. Say that plainly instead of pretending the browser provides an alternative it doesn't.
 
