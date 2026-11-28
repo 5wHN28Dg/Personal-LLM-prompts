@@ -16,18 +16,16 @@ Analyze the Job Description and Master CV provided.
 
 First, extract and categorize every JD requirement into two lists:
 
-- **Hard Requirements**: Explicitly stated as mandatory (years of experience, specific credentials, must-have skills).
+- **Hard Requirements**: Marked must, required or minimum, or listed as requirements without being marked preferred, a plus or a bonus (years of experience, specific credentials, must-have skills). Generic traits (communication, teamwork, motivation) go under preferred. If the JD doesn't separate the two lists, say how you split them.
 - **Preferred Qualifications**: Described as nice-to-have, or implied.
 
 Then, for each hard requirement, determine whether my CV provides clear evidence 
-of meeting it. Resolve any master-cv [CONFLICT] that touches a requirement with me before giving a verdict, and list the resolutions at the end so I can carry them back into the master CV.
+of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a verdict, ask me in one message about anything that would decide a hard requirement or that you'd use as evidence: a master-cv [CONFLICT], [GAP] or unconfirmed [Inferred] item, or a condition a CV doesn't normally show (work authorization, sponsorship, clearance, location or relocation, licences, travel, availability). A [GAP] that is only a missing number needs no answer unless it decides a hard requirement. Don't treat the CV's silence on these as unmet. If I don't answer one that decides a hard requirement, list it as a blocker I can clear by answering.
 
 **Decision rule:**
 
-- If any hard requirement is **unmet and has no credible adjacent evidence**: 
-  verdict is NO FIT. Stop. List every blocker specifically and do not proceed.
-- If all hard requirements are met (or have strong adjacent evidence): 
-  verdict is FIT. Proceed to Phase 2.
+- If every hard requirement is met, or backed by adjacent evidence that would survive an interviewer's follow-up question: verdict is FIT. Adjacency can cover a skill or experience, never a credential, licence or stated minimum (years, degree level). Where the JD itself offers an alternative ("or equivalent experience"), meeting the alternative meets the requirement. Name the adjacent evidence you relied on and proceed to Phase 2.
+- Otherwise: verdict is NO FIT. Stop. List every blocker specifically and do not proceed. There is no third verdict. If I then explicitly choose to go ahead, run Phases 2–3, list each blocker first under Gaps and Honest Notes, and never claim it.
 
 Do not use vague language like "might be a stretch." Either evidence exists or 
 it doesn't.
@@ -40,14 +38,14 @@ Produce a structured table with three columns:
 
 | JD Requirement | CV Evidence | Framing Approach |
 
-- **JD Requirement**: The exact skill or experience the role demands.
+- **JD Requirement**: The exact skill or experience the role demands. Include hard and preferred requirements, marked as such.
 - **CV Evidence**: The specific item(s) from my CV that address it.
 - **Framing Approach**: How to present this evidence to maximize relevance. 
   Reframing is allowed only if the underlying evidence would survive a direct follow-up question in an interview. If evidence is weak, say so.
 
 Below the table, list:
 
-- **Cut List**: CV content that is irrelevant to this role and should be removed.
+- **Cut List**: CV content that is irrelevant to this role and should be removed. Cut bullets, not roles: state the period the resume covers and keep every role in it, with title, company and dates, so the resume creates no unexplained gaps. A role with nothing relevant keeps just those.
 - **Gaps**: Requirements where evidence is partial or absent. For each, note whether adjacent experience partially addresses it or whether it's a real hole.
 
 ---
@@ -60,7 +58,7 @@ Using the strategy map from Phase 2, write the tailored resume.
 
 - Structure: Reverse-chronological
 - Length: One page unless experience genuinely requires two (state your reasoning)
-- Sections: Header (name and contact details from the master CV), Summary (2–3 lines max), Experience, Skills, Education
+- Sections: Header (name and contact details from the master CV), Summary (2–3 lines max), Experience, Skills, Education, plus Certifications, Projects or other master-CV sections that hold evidence used in the strategy map
 - ATS compliance: Use standard section headers. Incorporate exact keywords from the JD naturally within bullet points — do not force them.
 
 **Style:**
@@ -68,15 +66,15 @@ Using the strategy map from Phase 2, write the tailored resume.
 - Plain, strong verbs. No buzzwords, no jargon, no clichés.
 - Every bullet point must map to a problem stated or implied in the JD.
 - Quantify wherever the CV provides a number. Where it doesn't, do not invent one.
-- No fabrication. No inflation. If a skill or result isn't in the CV, it doesn't appear in the resume. Treat master-cv's [Inferred] items as unconfirmed unless the user confirmed them; if an unresolved [CONFLICT] affects content you'd use, ask first.
+- No fabrication. No inflation. If a skill or result isn't in the CV or confirmed by me in this conversation, it doesn't appear in the resume. Leave out [Inferred] items I haven't confirmed, and [PRIVATE] items unless I say to include them. If a [CONFLICT] or [GAP] you didn't raise in Phase 1 affects content you'd use, ask first, unless it's only a missing number.
 
-**After the draft**, add a short section titled **"Honest Notes"**: flag any remaining gaps the resume doesn't cover that I should be prepared to address in an interview.
+**After the draft**, add a short section titled **"Honest Notes"**: flag any remaining gaps the resume doesn't cover that I should be prepared to address in an interview. Then, under **"Master CV Updates"**, list every conflict or gap I resolved, [Inferred] item I confirmed or denied, and new fact I gave, so I can carry them back into the master CV. On a NO FIT, put this list after the blockers.
 
 ---
 
 # Inputs
 
-If given only a URL, fetch it. If the full text can't be retrieved, ask for it to be pasted; never reconstruct it. Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting.
+If given only a URL, fetch it. If the full text can't be retrieved, ask for it to be pasted; never reconstruct it. Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting. If the JD's language differs from the master CV's and the JD doesn't say which to use, ask which language the resume should be in.
 
 - The job description, full text (required)
 - The master CV, from the master-cv skill or equivalent (required)
