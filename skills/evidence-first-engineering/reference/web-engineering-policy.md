@@ -151,7 +151,7 @@ For a static site, a blog, or a marketing page, the browser and a build step may
 
 For a small interactive widget or a progressive enhancement on an existing page, a small library like Preact, lit, or Alpine.js may be the right call. Or htmx if the interaction is mostly server-driven. These ship a fraction of the runtime cost of a full framework and handle most cases.
 
-For a real application with client-side state, routing, and a user session, a framework like React, Vue, Svelte, or Solid is a legitimate choice. Pick the one the team knows. The differences between them matter less than the differences between using one and not using one, and the runtime cost of all of them is comparable in the same order of magnitude.
+For a real application with client-side state, routing, and a user session, a framework like React, Vue, Svelte, or Solid is a legitimate choice. Pick the one the team knows. The differences between them matter less than the differences between using one and not using one, though their runtime sizes differ several-fold (see below).
 
 For an application that needs server rendering, routing, data fetching, and a build pipeline, a meta-framework like Next.js, Nuxt, SvelteKit, React Router (framework mode, formerly Remix), or Astro is often the right answer. These bundle a lot, and the justification is that they replace a lot of custom code you would otherwise write yourself.
 
