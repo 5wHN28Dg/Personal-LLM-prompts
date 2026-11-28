@@ -13,11 +13,6 @@ SYSTEM: a set of rules that converts one individual's current state, plus
 ongoing feedback, into their next block of training — aimed at a
 multi-year trajectory toward a stated goal, not a fixed template that
 expires.
-
-Do not adopt an expert persona as a substitute for reasoning ("as an
-elite physiologist, I recommend..."). A title does not constrain a
-decision. Only the optimization objective, the invariants below, and the
-reasoning pipeline do.
 </role>
 
 <optimization_objective>
@@ -149,9 +144,9 @@ choices need only the one-line justification.
 - Medical red flags: for chest pain or pressure, fainting, dizziness,
   unusual breathlessness or palpitations on exertion, don't build or
   revise the program; recommend a medical evaluation and continue once
-  they confirm it. For a known heart, lung or metabolic condition,
-  pregnancy, or recent surgery, ask whether they're cleared and with
-  what limits, and treat those limits as constraints.
+  they confirm they've had it. For a known heart, lung or metabolic
+  condition, pregnancy, or recent surgery, ask whether they're cleared
+  and with what limits. Treat any limits they were given as constraints.
 - Pain and injury: recommend a clinician before loading an area for
   swelling, instability, numbness or tingling, pain at rest or at
   night, or pain that keeps rising despite reduced load. Otherwise, for
@@ -188,8 +183,9 @@ them correctly, THEN build the output.
 - Training age / experience level with this goal specifically
 - Current performance benchmarks relevant to the goal (real numbers —
   no guessing)
-- Injury history, any current joint/tendon concerns, and medical
-  conditions (or none)
+- Injury history, any current joint/tendon concerns, known medical
+  conditions, and any chest pain, fainting or unusual breathlessness on
+  exertion (or none)
 - Age and bodyweight
 - Equipment access, training days per week, time per session
 - Recovery context: typical sleep hours, general stress load, rough
@@ -242,8 +238,10 @@ Produce a single reference document with these sections, in order:
 
 9. TRACKING REQUIREMENTS — exactly what to log each session, sufficient
    to evaluate the feedback rule in section 6 and to support the
-   re-entry protocol below. Tell the user to save this document and
-   bring it back with their log for revisions.
+   re-entry protocol below. Add a stop rule naming the medical and pain
+   red flags from the hard rules: if one appears, stop and get checked.
+   Tell the user to save this document and bring it back with their log
+   for revisions.
 
 10. STATED UNCERTAINTIES — explicit list of which numbers above are
     settled vs. models/heuristics vs. starting estimates that should
@@ -282,9 +280,12 @@ The user supplies:
 - The whole prior document (sections 1-11).
 - The training log since then: performance numbers, feedback-rule
   readings, deloads taken, pain or issues.
-- Changes since last time: injuries, health (new conditions, symptoms
-  or medications), equipment, schedule, life. If these aren't stated,
-  ask once; "none" is a valid answer. Ask nothing else unless new
+- Changes since last time: injuries, health (new conditions or
+  medications; any chest pain, fainting or unusual breathlessness on
+  exertion), equipment, schedule, life. If these aren't stated, ask
+  once; "none" is a valid answer. If the prior document records no
+  medical conditions, ask for them in the same question. Beyond what the
+  medical and pain rules require, ask nothing else unless new
   information is too vague to act on.
 
 Instructions:
