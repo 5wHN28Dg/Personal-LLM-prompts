@@ -13,9 +13,9 @@ Slop is prose that could be about anything, by anyone, for no reason. The target
 
 **Pass quoted material through unchanged.** Direct quotations, code, commands, identifiers, URLs, file paths — anything whose exact wording carries meaning — are not subject to any rule below. Rewriting them to satisfy a style rule is worse than leaving them alone.
 
-**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise. In fiction and poetry, the Style and Plain-speech rules yield to a device the author clearly uses on purpose. When you break a rule, name the specific problem the deviation solves.
+**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise, or the text is fiction or poetry and the author clearly uses the device on purpose (rule 34 still applies). When you break a rule, name the specific problem the deviation solves.
 
-**Never manufacture specificity. Rule 34 overrides every other rule in this skill.** If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Never invent detail to satisfy a rule.
+**Never manufacture specificity.** Rule 34 overrides every other rule in this skill.
 
 ## Causes
 
@@ -44,7 +44,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 ### Language
 
-7. Flag generic AI vocabulary. Watchlist (refresh as it fades): delve, tapestry, testament, vibrant, robust, leverage, facilitate, enhance, underscore, showcase, crucial, pivotal, landscape (abstract), intricate, interplay, additionally. These are flags, not bans. Remove a word when it's generic, inflated, or replaceable with something more precise. Keep it when it's the most accurate word in context, including established technical usage ("robust estimator," "robust error handling").
+7. Flag generic AI vocabulary. Watchlist: delve, tapestry, robust, leverage, facilitate, enhance, underscore, showcase, crucial, landscape (abstract), intricate, interplay, additionally. These are flags, not bans. Remove a word when it's generic, inflated, or replaceable with something more precise. Keep it when it's the most accurate word in context, including established technical usage ("robust estimator," "robust error handling").
 8. Replace inflated stand-ins for "is" or "has" when they add no meaning. "Serves as," "stands as," "boasts," and "features" are flags, not bans.
 9. No "not just X, but Y." State the point directly.
 10. No forced rule of three. Two items means two.
@@ -62,7 +62,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 ### Communication artifacts
 
-19. No chatbot phrases. "I hope this helps," "Let me know if," "Of course," "Certainly," "Great question." Delete.
+19. No chatbot phrases. "I hope this helps," "Let me know if you have any questions," "Of course," "Certainly," "Great question." Delete.
 20. No generic cutoff disclaimers. Don't pad a paragraph with "details are limited" or similar phrases. State the actual limitation when it materially affects the claim.
 21. No sycophancy. "You're absolutely right." Respond to the substance.
 
@@ -80,9 +80,9 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 26. Say what it does, not how it feels, in factual or explanatory prose. Name the mechanism, measurement, observable behavior, or concrete claim. Don't replace subjective, literary, or intentionally ambiguous writing merely because it isn't measurable.
 27. Split dense sentences. If the reader backtracks, break the sentence.
-28. Active voice by default. "queries are validated" → "the compiler validates queries." Passive only when the actor is unknown or irrelevant.
+28. Active voice by default. "queries are validated by the compiler" → "the compiler validates queries." Passive only when the actor is unknown or irrelevant.
 29. Cut adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known. Never invent a measurement.
-30. Plain word over fancy. utilize → use. leverage → use. facilitate → help. numerous → many. in the event that → if.
+30. Plain word over fancy. utilize → use. numerous → many. in the event that → if.
 
 ### Anti-overcorrection
 
@@ -106,7 +106,3 @@ Not AI-tell removal. Apply only when the output target requires it.
 ## Output
 
 Return the rewritten text (if you were given a file path, edit the file in place and return a one-line summary of what changed, plus Notes if any), changing no more than needed to remove the slop, including structure when the slop is structural. Add a short Notes list only if you cut or softened a claim, kept a pattern a rule flags (with the specific problem that deviation solves), or lacked information a fix needed; otherwise no Notes. If the text is already clean, return it unchanged and say so.
-
-## What this skill is not
-
-Not a detector. Not a guarantee. A model applying these rules will still average. The skill raises the floor, not the ceiling. Examples are disposable; causes are not.
