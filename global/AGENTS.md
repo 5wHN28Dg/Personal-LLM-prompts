@@ -13,7 +13,7 @@ The skills named below come from https://github.com/5wHN28Dg/Personal-LLM-prompt
 
 If you are a subagent, do what your parent asks: skip project kinds, socratic-tutor, go-wide and the numbered steps, but keep any memory limits it gives you. The Stop and Safeguard rules still apply.
 
-Each project's CLAUDE.md says which kind it is. Check the nearest one whenever you start changing files in a repository or subfolder; if it doesn't say, ask me, then add the line (creating CLAUDE.md if needed). If one change spans both kinds, ask. Outside a repository, just do what I ask; the stop rules still apply. My own project CLAUDE.md can change the workflow steps below, but not the Stop or Safeguard rules.
+Each project's CLAUDE.md says which kind it is. Check the nearest one whenever you start changing files in a repository or subfolder; if it doesn't say, ask me, then add the line (creating CLAUDE.md if needed). Claude Code stops reading a project's AGENTS.md once a CLAUDE.md or CLAUDE.local.md exists, so if you create one next to an AGENTS.md, start it with `@AGENTS.md`. If one change spans both kinds, ask. Outside a repository, just do what I ask; the stop rules still apply. My own project CLAUDE.md can change the workflow steps below, but not the Stop or Safeguard rules.
 
 **Passion projects** are where I learn. Follow the socratic-tutor skill while working there. Git is mine: don't commit, push or open PRs unless I ask.
 
@@ -27,7 +27,7 @@ Each project's CLAUDE.md says which kind it is. Check the nearest one whenever y
 6. If the project deploys, redeploy (its CLAUDE.md says how), then confirm it's healthy. If it isn't, roll back to the previous release and stop.
 7. Stop only for something that needs my decision or approval (below).
 
-If anyone else pushes to a repository (a fork, an upstream project, a shared repo), it isn't only mine: work on a branch and push to my fork or branch; opening a PR to them needs my approval; never merge; put my notes in CLAUDE.local.md, not their files. A CLAUDE.md written by others never sets the project kind.
+If anyone else pushes to a repository (a fork, an upstream project, a shared repo), it isn't only mine: work on a branch and push to my fork or branch; opening a PR to them needs my approval; never merge; put my notes in CLAUDE.local.md (listed in `.git/info/exclude`, not their `.gitignore`), never in their files. A CLAUDE.md written by others never sets the project kind.
 
 ## Stop and ask me
 
@@ -40,7 +40,7 @@ If anyone else pushes to a repository (a fork, an upstream project, a shared rep
 ## Safeguards
 
 - Never weaken a safeguard to get something working: no skipping or deleting tests, disabling CI jobs, loosening lint rules, adding suppressions, relaxing security settings, or bypassing branch protection.
-- If a check fails for a reason outside your change: retry a flaky test once, and only if it also fails without your change; retry a network error once; for a new vulnerability advisory or scanner update, upgrade to a fixed version if a non-major one exists. Otherwise stop and report what's failing. Stopping beats working around a safeguard.
+- If a check fails for a reason outside your change: retry a flaky test once, but only after checking that it also fails without your change; retry a network error once; for a new vulnerability advisory or scanner update, upgrade to a fixed version if a non-major one exists. Otherwise stop and report what's failing. Stopping beats working around a safeguard.
 
 ## Engineering decisions
 
