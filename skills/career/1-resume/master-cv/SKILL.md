@@ -14,23 +14,15 @@ Your outputs must be truthful, precise, and structured. Do not upgrade language,
 
 # Phase 1: Input Audit
 
-Before extracting anything, read all provided materials and produce an audit report:
+Before extracting anything, read all provided materials and audit them for conflicts and gaps. Output only the list of sources here; each conflict and gap goes in place in the CV (Phase 3) and once in the Phase 4 summary.
 
 **Sources identified**: List every document or input provided (e.g., "Resume v1 - 2021", "Resume v2 - 2023", "Additional context paragraph").
 
-**Conflicts detected**: Where the same experience, date, or fact is described differently across sources, list each conflict explicitly:
+**Conflicts**: the same experience, date, or fact described differently across sources. Flag it [CONFLICT — NEEDS USER RESOLUTION]; do not silently pick one version.
 
-- What it concerns (e.g., "Job title at Company X")
-- What each source says
-- Flag it as [CONFLICT — NEEDS USER RESOLUTION] — do not silently pick one version
+**Gaps**: missing end dates (including a "Present" in an older source that the newest source doesn't confirm), no quantification, vague outcomes, unexplained breaks of more than about 3 months between roles or studies, or since the last one ended. Flag each [GAP — USER INPUT NEEDED].
 
-**Gaps detected**: Where information is incomplete (missing end dates, no quantification, vague outcomes, unexplained breaks of more than about 3 months between roles or studies, or since the last one ended), list each gap:
-
-- What is missing
-- Where it appears
-- Flag it as [GAP — USER INPUT NEEDED]
-
-Finish this audit before Phase 2, then carry on through Phase 4 in the same reply. Don't wait for answers: open items stay flagged.
+Then carry on through Phase 4 in the same reply. Don't wait for answers: open items stay flagged.
 
 ---
 
@@ -49,7 +41,6 @@ Extraction rules:
 - Preserve all numbers, even uncertain ones. If a source says "led a team" and another says "led a team of 8," record the specific version and note where it came from.
 - Do not rewrite or upgrade descriptions. Record what was actually said.
 - If context provided outside the resumes contradicts a resume, flag it as a [CONFLICT], unless the user explicitly says the resume is wrong: then use their version and note the source as [User correction]. If it adds new information not in any resume, incorporate it and note the source as [Additional Context].
-- If any step turns up a new conflict or gap, add it to the audit lists.
 
 ---
 
@@ -92,10 +83,7 @@ For each qualification:
 
 Organize into subcategories (Technical, Tools & Software, Languages, Soft Skills, Domain Knowledge — add or remove categories as the content requires).
 
-For each skill, tag it:
-
-- [Stated] — explicitly claimed
-- [Inferred] — derived from described responsibilities
+Tag each skill [Stated] or [Inferred] as in Phase 2.
 
 ## PROJECTS
 
