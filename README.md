@@ -23,7 +23,7 @@ To use a single skill without the plugin, copy its folder into `~/.claude/skills
 
 ## General
 
-- **`epistemic-standards`**: the system prompt I use with every LLM except coding agents. It consults rather than teaches: it reasons without flattery, says when it's unsure, and states the criteria behind any judgment so I can check the reasoning instead of trusting it. It works best as a system prompt or custom instructions. In Claude Code you can import it from a `CLAUDE.md` with `@<your clone>/skills/epistemic-standards/SKILL.md` (a git clone of this repo, not the plugin's install folder, which moves on every update), or invoke it to switch a session over.
+- **`epistemic-standards`**: the system prompt I use with every LLM except coding agents. It consults rather than teaches: it reasons without flattery, says when it's unsure, and states the criteria behind any judgment so I can check the reasoning instead of trusting it. It works best as a system prompt or custom instructions. To use it in Claude Code anyway, import it from a `CLAUDE.md` with `@<your clone>/skills/epistemic-standards/SKILL.md` (a git clone of this repo, not the plugin's install folder, which moves on every update), or invoke it to switch a session over.
 
 - **`socratic-tutor`**: a Socratic tutor for coding agents. I don't use coding agents to write code for me. I use them as a thinking partner that pushes back, adapts to what I actually understand, and doesn't trade truth for comfort. By default it guides instead of answering; it gives a direct answer for plain lookups, boilerplate, code reviews, or when I say "just show me". TLDR: if you want a prompt that makes your coding agent do the coding for you, this isn't it. Don't use it, you'll hate it.
 
@@ -37,7 +37,7 @@ To use a single skill without the plugin, copy its folder into `~/.claude/skills
 
 - **`evidence-first-engineering`**: for coding agents. Before adding a dependency, a framework or custom code, find out what the platform already provides, and add only what it doesn't, while keeping accessibility, security and measurement discipline. `SKILL.md` is the one-page rule set; the full reasoning is in two essays in its `reference/` folder (native platforms and the web), which the agent opens only when it needs them.
 
-- **`go-wide`**: for coding agents on Linux with systemd. Lets the agent work as parallel as it can (many subagents, simultaneous builds and tests) without running the machine out of memory: it caps the agent session's memory with a cgroup, runs heavy commands in their own kill-first groups, and starts a watcher that stops the largest runaway job by itself. The shell scripts it uses are in its `scripts/` folder.
+- **`go-wide`**: for coding agents on Linux with systemd (elsewhere, such as macOS or a container, it falls back to a weaker watch-only mode). Lets the agent work as parallel as it can (many subagents, simultaneous builds and tests) without running the machine out of memory: it caps the agent session's memory with a cgroup, runs heavy commands in their own kill-first groups, and starts a watcher that stops the largest runaway job by itself. The shell scripts it uses are in its `scripts/` folder.
 
 ## Job applications
 
@@ -50,7 +50,7 @@ These live in `skills/career/`, in folders numbered by stage: `0-should-i-work-h
 2. **`master-cv`**: builds a complete, factual master CV from messy inputs (old resumes, notes), and lists every conflict, gap and inferred skill for you to confirm.
 3. **`tailor-resume`**: checks a job description against your master CV. If a hard requirement is unmet, it stops and says NO FIT. If you fit, it maps the job's requirements to your evidence and writes a tailored resume with nothing invented.
 4. **`cover-letter-research`**: finds the specific, sourced, recent facts about the company that a "why this company, right now" paragraph needs. No mission-statement filler.
-5. **`cover-letter`**: writes the cover letter and/or the application email and subject line from the job description, `tailor-resume`'s strategy map and the tailored resume.
+5. **`cover-letter`**: writes the cover letter and/or the application email and subject line from the job description, `tailor-resume`'s strategy map, the tailored resume and, if you ran it, `cover-letter-research`'s brief.
 6. **`company-intel`**: a fuller company briefing for interview prep: what they do, size and ownership, recent news, culture evidence, the team or hiring manager, and why they're probably hiring now. Every claim is sourced and dated.
 7. **`interview-prep`**: answers to your interview questions in your own voice, grounded only in your real experience and consistent with the resume you submitted, with salary-negotiation turns, delivery notes and likely follow-up questions. Send all your questions and documents at once so it builds the whole picture before answering. In other LLMs, Part 1 can go in the system prompt field and Part 2's inputs in your first message.
 
