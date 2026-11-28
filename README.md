@@ -57,7 +57,7 @@ These live in `skills/career/`, in folders numbered by stage: `0-should-i-work-h
 Also for job hunting:
 
 - **`linkedin-review`**: evaluates your LinkedIn profile against your goal and target audience, both on whether the right people can find it and on how they'll judge it, with the top 3 fixes written out.
-- **`linkedin-reader`**: role-plays the average, silent LinkedIn reader and gives a gut reaction to a post or headline: would they stop scrolling, read it, engage?
+- **`linkedin-reader`**: role-plays the average, silent LinkedIn reader (or one you name) and gives a gut reaction to a post or headline: would they stop scrolling, read it, engage?
 
 ## Everything else
 
