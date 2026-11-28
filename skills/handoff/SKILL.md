@@ -26,7 +26,7 @@ Explicitly omit:
 
 - Pleasantries and meta-discussion about the conversation itself
 - False starts and intermediate versions of anything later revised (but keep a one-line note of each rejected approach and why)
-- The back-and-forth of questions the conversation resolved (record the outcome as a decision)
+- The back-and-forth of questions the conversation resolved
 
 Format: prose is preferred. Use headers or sections only where the content has genuinely distinct domains that would be confusing without separation. Length should match the complexity of the conversation — do not pad for thoroughness, and do not compress at the cost of losing context a new model would need to continue without confusion.
 
