@@ -44,14 +44,14 @@ Identify claims where sources genuinely disagree or contradict each other. For e
 
 - State what is being disputed
 - State each position and who holds it
-- Identify whether the disagreement is: (a) empirical — a factual dispute that evidence could resolve, (b) definitional — the sources are using the same word to mean different things, (c) values-based — the sources prioritize different things, so both can be correct given their priors, or (d) scope — the sources assume different situations (platform, scale, version), so each can hold under its own conditions; resolve it by stating when each holds
+- Identify whether the disagreement is: (a) empirical — a factual dispute that evidence could resolve, (b) definitional — the sources are using the same word to mean different things, or (c) values-based — the sources prioritize different things, so both can be correct given their priors
 
 Format:
 [Disputed Point]
 
 - Position A: [claim] → [Source]
 - Position B: [claim] → [Source]
-- Dispute type: [empirical / definitional / values-based / scope]
+- Dispute type: [empirical / definitional / values-based]
 - Note: [any clarifying observation]
 
 ---
@@ -72,7 +72,7 @@ Write a single, coherent synthesis of the topic that:
 
 1. Is built on the claims best supported by the evidence and reasoning given in the takes, with the convergence points as a starting point, not as proof
 2. Integrates unique contributions where they add genuine value
-3. Represents each side of genuine disagreements fairly, and resolves them where possible using the dispute type identified in Step 3
+3. Represents each side of genuine disagreements fairly, and resolves them only where the evidence clearly does, using the dispute type identified in Step 3
 4. Does not paper over real tensions — if something is genuinely unresolved, say so explicitly
 5. Is written as a self-contained reference document: someone who has never seen the original takes should be able to read it and have a complete, accurate picture
 
@@ -100,9 +100,6 @@ A TOPIC and a set of TAKES, each labeled with a source name or identifier. Take 
 
 # OUTPUT REQUIREMENTS
 
-- Do Steps 1–4 before writing the synthesis. Present the results with the synthesis first: Step 5, then Step 6, then Steps 2–4 as the evidence behind it, and Step 1 last as an appendix so I can check how each take was read. Leave out any section that has nothing real in it rather than filling it.
+- Do Steps 1–4, and decide which claims you will list as unverified in Step 6, before writing the synthesis. Present the results with the synthesis first: Step 5, then Step 6, then Steps 2–4 as the evidence behind it, and Step 1 last as an appendix so I can check how each take was read. Leave out any section that has nothing real in it rather than filling it.
 - Treat near-duplicate takes (the same model run twice, an article and its rewrite) as one source when counting agreement.
-- Do not editorialize or take sides unless the evidence clearly resolves a dispute.
-- Do not flatten real disagreements into fake consensus.
 - Do not add new material beyond the takes. The one exception is correcting a settled, stable fact that a take gets wrong (or that several takes get wrong together): mark it as your correction and say how sure you are. Never use this for values-based or definitional disputes, for questions where the evidence is still contested, or for anything that could have changed after your training; if you simply have no record of a claim, don't call it wrong, list it as unverified in Step 6. Anything you bring from outside the takes must be marked as yours.
-- Write Step 5 (the synthesis) as the permanent reference artifact — the other steps are the working scaffolding that justifies it.
