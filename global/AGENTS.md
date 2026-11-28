@@ -13,7 +13,7 @@ The skills named below come from https://github.com/5wHN28Dg/Personal-LLM-prompt
 
 If you are a subagent, do what your parent asks: skip project kinds, socratic-tutor, go-wide and the numbered steps, but keep any memory limits it gives you. The Stop and Safeguard rules still apply.
 
-Each project's CLAUDE.md says which kind it is. Check the nearest one whenever you start changing files in a repository or subfolder; if it doesn't say, ask me, then add the line (creating CLAUDE.md if needed). Claude Code stops reading a project's AGENTS.md once a CLAUDE.md or CLAUDE.local.md exists, so if you create one next to an AGENTS.md, start it with `@AGENTS.md`. If one change spans both kinds, ask. Outside a repository, just do what I ask; the stop rules still apply. My own project CLAUDE.md can change the workflow steps below, but not the Stop or Safeguard rules.
+Each project's CLAUDE.md says which kind it is. Check the nearest one whenever you start changing files in a repository or subfolder; if it doesn't say, ask me, then add the line to CLAUDE.md (creating it if needed), or to CLAUDE.local.md in a repo others push to. Claude Code stops reading a project's AGENTS.md once a CLAUDE.md or CLAUDE.local.md exists, so if you create one next to an AGENTS.md, start it with `@AGENTS.md`. If one change spans both kinds, ask. Outside a repository, just do what I ask; the stop rules still apply. My own project CLAUDE.md can change the workflow steps below, but not the Stop or Safeguard rules.
 
 **Passion projects** are where I learn. Follow the socratic-tutor skill while working there. Git is mine: don't commit, push or open PRs unless I ask.
 
