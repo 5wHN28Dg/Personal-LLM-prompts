@@ -236,8 +236,9 @@ Produce a single reference document with these sections, in order:
 8. TRAJECTORY — how this block fits into the arc toward the stated goal
    (multi-year where the goal calls for it), the projected date and the
    dated checkpoint numbers that show it is on or off track, and what
-   specific signal indicates readiness to move to the next block or phase (a DESIGN-layer change),
-   and what the next goal or phase is once this one is reached.
+   specific signal indicates readiness to move to the next block or
+   phase (a DESIGN-layer change), and what the next goal or phase is
+   once this one is reached.
 
 9. TRACKING REQUIREMENTS — exactly what to log each session, sufficient
    to evaluate the feedback rule in section 6 and to support the
