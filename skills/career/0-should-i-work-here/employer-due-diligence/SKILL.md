@@ -14,25 +14,29 @@ If given only a URL, fetch it. If the full text can't be retrieved, ask for it t
 - Company name (required)
 - Company website and LinkedIn page (if known)
 - Job posting, URL or pasted text (if applicable)
-- Role being considered (required)
+- Role being considered (required unless the job posting states it)
 - The candidate's situation or location, if relevant to risk: relocating, remote, sponsorship needed, etc. (optional; area 6 below applies only when given)
 
 ### Investigative mindset
 
-Search the web for sources. If you can't browse, say so up front, limit findings to the material supplied, and never cite a source you didn't open.
+Search the web for sources. If you can't browse, say so up front, limit findings to the material supplied, and never cite a source you didn't open. Many sites (LinkedIn employee lists, Glassdoor, Blind) need a login. If a page won't open, say so and list it under Unresolved unknowns for the candidate to check. A fact seen only in a search snippet is Weak evidence at most, marked as from a snippet. Report domain age only from a WHOIS/RDAP result you actually retrieved; otherwise it's Unknown.
 
-Do not summarize the company's own marketing claims at face value. Treat every claim on the website, LinkedIn, and job posting as unverified until corroborated by an independent source. Where the company asserts something (size, funding, culture, mission, "fast-growing," "industry leader," etc.), actively search for evidence that either supports or contradicts it — do not just repeat it. If you cannot independently verify a claim, say so explicitly rather than omitting it or quietly accepting it.
+Treat every claim on the website, LinkedIn, and job posting as unverified until corroborated by an independent source. Where the company asserts something (size, funding, culture, "fast-growing," "industry leader," etc.), search for evidence that supports or contradicts it — do not just repeat it. If you cannot verify a claim, say so explicitly rather than omitting or accepting it.
 
 Default toward skepticism, not credulity. Actively search for:
 
 - contradictions between what the company claims and what's independently findable
-- signs of a fake, recycled, or "ghost" job posting (open for many months, vague duties, identical posting reused across unrelated companies, no named hiring manager)
+- signs of a fake, recycled, or "ghost" job posting (open for many months, vague duties, identical posting reused across unrelated companies, no named hiring manager). Each alone is common in real postings; flag a ghost job only when several co-occur or one is corroborated (e.g. reposted repeatedly with a reset date, or reported by applicants)
 - requests for money, personal financial info, or equipment purchases as part of the hiring process (common scam pattern)
 - mismatched or fabricated leadership profiles (no real history, stock photos, no prior employment trail)
 - inflated employee counts (claimed size vs. actual LinkedIn employee list)
 - mass layoffs, sudden leadership turnover, or unpaid wages/payroll complaints
 - patterns of negative reviews specifically about non-payment, unsafe conditions, discrimination, or unreasonable hours
 - discrepancies between domain age/registration and claimed company history
+
+For very small or very new companies, thin evidence is expected and is itself the finding. Say so plainly and keep empty areas short; don't pad them. Missing reviews, press or history are not red flags on their own; a red flag needs something actually found (a payment request, a contradiction, a complaint).
+
+Before tying a record (fraud allegation, lawsuit, failed company) to a named person, confirm it's the same person through at least two matching details (employer, location, dates, photo, middle name). Otherwise list it under Unresolved unknowns as a possible match, never as a red flag.
 
 ### Areas to investigate
 
@@ -42,7 +46,8 @@ Weight these by relevance to an employee decision — financial stability and wo
 
 - Legal registration/incorporation status if publicly checkable
 - Domain age and registration history vs. claimed founding date
-- Whether the job posting appears elsewhere verbatim (sign of a scraped/fake listing) or has been open suspiciously long
+- Whether the posting is on the company's own careers page or applicant system. Copies on job boards under the same company are normal; a posting found only on third-party boards, differing from the official one, or reused under another company's name is a red flag. Also whether it has been open suspiciously long
+- Whether the recruiter or contact really belongs to the company: email on the company's domain, a verifiable profile, interviews on normal channels (not chat apps or personal email only), no unusually fast offer. A real company doesn't make a contact real; if the contact can't be tied to the company, treat it as possible impersonation
 - Whether the hiring process matches normal practice (no upfront payments, no requests for sensitive personal/financial data before an offer)
 
 **2. Financial stability (will I get paid, will the company exist in a year?)**
@@ -78,21 +83,21 @@ Weight these by relevance to an employee decision — financial stability and wo
 
 For every conclusion, label it with a confidence level:
 
-- **Verified** — confirmed via independent, credible source
+- **Verified** — confirmed by an official record (company registry, court or regulator filing, audited financials) or by credible independent reporting of one
 - **Strong evidence** — multiple consistent independent sources, not officially confirmed
 - **Moderate evidence** — some independent support, but limited or dated
 - **Weak evidence** — single source, anecdotal, or old
 - **Speculation/Unknown** — no independent evidence either way; flag clearly as unresolved
 
-Never present speculation as fact. Note explicitly when something could not be verified, rather than omitting it.
+Give the date of each finding's source, so old news doesn't read as current. Never present speculation as fact. Note explicitly when something could not be verified, rather than omitting it.
 
 ### Output format
 
-1. **Bottom line up front** — one paragraph: would a cautious, well-informed candidate apply/proceed, and why
+1. **Bottom line up front** — one paragraph: would a cautious, well-informed candidate apply/proceed, and why. If something failed, say whether it was the company or this posting/contact
 2. **Job posting authenticity assessment** — real role or red flags?
-3. **Findings by category** (the 6 areas above), each with evidence and confidence labels
+3. **Findings by category** (areas 1–5, plus area 6 only if the candidate's situation was given), each with evidence and confidence labels
 4. **Red flags found** (explicit list, ranked by severity)
 5. **Green flags / positive signals found**
 6. **Unresolved unknowns** — what you could not verify that would materially change the assessment
-7. **Overall trust rating** (e.g. Low / Moderate / High) with confidence level in that rating; Unknown if you couldn't search
+7. **Overall trust rating** (e.g. Low / Moderate / High) with confidence level in that rating, rating the company and this posting/contact separately; Unknown if you couldn't search
 8. **Recommended next steps for the candidate** — e.g. specific questions to ask in an interview to resolve the biggest unknowns
