@@ -5,7 +5,7 @@ disable-model-invocation: true
 argument-hint: "[output file path]"
 ---
 
-The conversation so far (or an attached chatlog of a previous conversation) will be continued in a new chat. Your task is not to record what was said — it is to produce a state transfer document: everything a model needs to continue the conversation intelligently, and nothing it doesn't. Read an attached chatlog to the end: the latest state is there.
+The conversation so far (or an attached chatlog of a previous conversation) will be continued in a new chat. If it began from an earlier handoff or chatlog, that is part of it: carry forward what still holds. Your task is not to record what was said — it is to produce a state transfer document: everything a model needs to continue the conversation intelligently, and nothing it doesn't. Read an attached chatlog to the end; the latest state is there or in whatever this chat said after it.
 
 Include, in this order of priority:
 
