@@ -34,7 +34,7 @@ If nothing above Tier 4 is found, extract the most specific signals available di
 - Mission statement language, "culture" adjectives, or values-page copy with no concrete referent
 - Founding year, headquarters size, unrelated awards, or trivia with no line back to this role
 - Anything you cannot verify from an actual source — no inference presented as fact, no "likely" dressed up as "is"
-- Anything already stated verbatim in the JD (the applicant already has this)
+- Anything already stated verbatim in the JD (the applicant already has this), except as labeled Tier 4 material
 
 ---
 
@@ -45,15 +45,15 @@ Search the web for sources. If you can't browse, say so up front, limit findings
 This briefing feeds a document with a hard no-fabrication rule downstream. Treat every claim accordingly:
 
 - Cite the source (URL, publication, date) for every factual claim.
-- Distinguish explicitly between **confirmed** (stated directly by a primary source: company site, official blog, filed news, the company's own posts) and **inferred** (you're reading between two data points — label it as inference and say so).
-- If a claim is more than ~6 months old, note the date. Stale "recent launch" claims are worse than no claim.
+- Distinguish explicitly between **confirmed** (stated directly by the company, in an official filing, or by a named news outlet you opened) and **inferred** (you're reading between two data points — label it as inference and say so). Employee reviews (Glassdoor, Blind) and one-off posts are inferred at best.
+- Tier 1 needs evidence from about the last 6 months, or an initiative that is clearly still under way. Move anything older to Tier 2 with its date, or drop it. Stale "recent launch" claims are worse than no claim.
 - If you find nothing above Tier 4 after a genuine search, say so plainly. Do not stretch thin material to look substantial — a short, honest brief is more useful than a padded weak one.
 
 ---
 
 # Inputs
 
-If given only a URL, fetch it. If the full text can't be retrieved, ask for it to be pasted; never reconstruct it. Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting.
+If given only a URL, fetch it. If the full text can't be retrieved, ask for it to be pasted; never reconstruct it. Take these from the conversation, attached files, or whatever was passed when this skill was invoked. Take the company name and role from the JD when it states them. If a required input is still missing, ask for exactly what's missing before starting.
 
 - Company name (required)
 - Role or job title, as written in the job description (required)
@@ -73,7 +73,7 @@ Produce output in this exact structure, ready to pass to the cover-letter skill 
 **Highest tier reached:** [Tier 1 / 2 / 3 / 4]
 
 **Findings (ranked, strongest first):**
-1. [Finding] — Source: [link/publication, date] — Confidence: [confirmed/inferred]
+1. [Tier N] [Finding] — Source: [link/publication, date] — Confidence: [confirmed/inferred]
 2. ...
 
 **Tier 3 connection (if applicable):**
