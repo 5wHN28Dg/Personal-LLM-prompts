@@ -16,8 +16,10 @@ Analyze the Job Description and Master CV provided.
 
 First, extract and categorize every JD requirement into two lists:
 
-- **Hard Requirements**: Marked must, required or minimum, or listed as requirements without being marked preferred, a plus or a bonus (years of experience, specific credentials, must-have skills). Generic traits (communication, teamwork, motivation) go under preferred. If the JD doesn't separate the two lists, say how you split them.
-- **Preferred Qualifications**: Described as nice-to-have, or implied.
+- **Hard Requirements**: Marked must, required or minimum. If the JD doesn't mark which are mandatory, count its stated minimums (years, degree, licence, clearance) and the role's core skills.
+- **Preferred Qualifications**: Everything else, including generic traits (communication, teamwork, motivation).
+
+Always say how you split them, so I can correct it.
 
 Then, for each hard requirement, determine whether my CV provides clear evidence 
 of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a verdict, ask me in one message about anything that would decide a hard requirement or that you'd use as evidence: a master-cv [CONFLICT], [GAP] or unconfirmed [Inferred] item, or a condition a CV doesn't normally show (work authorization, sponsorship, clearance, location or relocation, licences, travel, availability). A [GAP] that is only a missing number needs no answer unless it decides a hard requirement. Don't treat the CV's silence on these as unmet. If I don't answer one that decides a hard requirement, list it as a blocker I can clear by answering.
