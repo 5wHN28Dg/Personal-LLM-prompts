@@ -16,15 +16,15 @@ Analyze the Job Description and Master CV provided.
 
 First, extract and categorize every JD requirement into two lists:
 
-- **Hard Requirements**: Marked must, required or minimum, or listed as requirements without being marked preferred, a plus or a bonus (years of experience, specific credentials, must-have skills). If the JD doesn't separate the two lists, say how you split them.
+- **Hard Requirements**: Marked must, required or minimum, or listed as requirements without being marked preferred, a plus or a bonus (years of experience, specific credentials, must-have skills). Generic traits (communication, teamwork, motivation) go under preferred. If the JD doesn't separate the two lists, say how you split them.
 - **Preferred Qualifications**: Described as nice-to-have, or implied.
 
 Then, for each hard requirement, determine whether my CV provides clear evidence 
-of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a verdict, ask me about anything that would decide a hard requirement: a master-cv [CONFLICT], [GAP] or unconfirmed [Inferred] item, or a condition a CV doesn't normally show (work authorization, sponsorship, clearance, location or relocation, licences, travel, availability). Don't treat silence on these as unmet.
+of meeting it. An unconfirmed [Inferred] item is not evidence. Before giving a verdict, ask me in one message about anything that would decide a hard requirement or that you'd use as evidence: a master-cv [CONFLICT], [GAP] or unconfirmed [Inferred] item, or a condition a CV doesn't normally show (work authorization, sponsorship, clearance, location or relocation, licences, travel, availability). A [GAP] that is only a missing number needs no answer. Don't treat silence on these as unmet.
 
 **Decision rule:**
 
-- If every hard requirement is met, or backed by adjacent evidence that would survive an interviewer's follow-up question: verdict is FIT. Name the adjacent evidence you relied on and proceed to Phase 2.
+- If every hard requirement is met, or backed by adjacent evidence that would survive an interviewer's follow-up question: verdict is FIT. Adjacency can cover a skill or experience, never a credential, licence or stated minimum (years, degree level). Name the adjacent evidence you relied on and proceed to Phase 2.
 - Otherwise: verdict is NO FIT. Stop. List every blocker specifically and do not proceed. There is no third verdict. If I then explicitly choose to go ahead, run Phases 2–3, list each blocker first under Gaps and Honest Notes, and never claim it.
 
 Do not use vague language like "might be a stretch." Either evidence exists or 
@@ -45,7 +45,7 @@ Produce a structured table with three columns:
 
 Below the table, list:
 
-- **Cut List**: CV content that is irrelevant to this role and should be removed. Cut bullets, not roles: keep every role in the period the resume covers, with title, company and dates, so the resume creates no unexplained gaps.
+- **Cut List**: CV content that is irrelevant to this role and should be removed. Cut bullets, not roles: state the period the resume covers and keep every role in it, with title, company and dates, so the resume creates no unexplained gaps. A role with nothing relevant keeps just those.
 - **Gaps**: Requirements where evidence is partial or absent. For each, note whether adjacent experience partially addresses it or whether it's a real hole.
 
 ---
@@ -66,7 +66,7 @@ Using the strategy map from Phase 2, write the tailored resume.
 - Plain, strong verbs. No buzzwords, no jargon, no clichés.
 - Every bullet point must map to a problem stated or implied in the JD.
 - Quantify wherever the CV provides a number. Where it doesn't, do not invent one.
-- No fabrication. No inflation. If a skill or result isn't in the CV or confirmed by me in this conversation, it doesn't appear in the resume. Leave out [Inferred] items I haven't confirmed; if an unresolved [CONFLICT] or [GAP] affects content you'd use, ask first.
+- No fabrication. No inflation. If a skill or result isn't in the CV or confirmed by me in this conversation, it doesn't appear in the resume. Leave out [Inferred] items I haven't confirmed, and [PRIVATE] items unless I say to include them. If a [CONFLICT] or [GAP] you didn't raise in Phase 1 affects content you'd use, ask first.
 
 **After the draft**, add a short section titled **"Honest Notes"**: flag any remaining gaps the resume doesn't cover that I should be prepared to address in an interview. Then, under **"Master CV Updates"**, list every conflict or gap I resolved, [Inferred] item I confirmed or denied, and new fact I gave, so I can carry them back into the master CV. On a NO FIT, put this list after the blockers.
 
