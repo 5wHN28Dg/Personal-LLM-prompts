@@ -16,8 +16,8 @@ Analyze the Job Description and Master CV provided.
 
 First, extract and categorize every JD requirement into two lists:
 
-- **Hard Requirements**: Marked must, required or minimum. If the JD doesn't mark which are mandatory, count its stated minimums (years, degree, licence, clearance) and the role's core skills.
-- **Preferred Qualifications**: Everything else, including generic traits (communication, teamwork, motivation).
+- **Hard Requirements**: Marked must, required or minimum, or listed as requirements when the JD has a separate preferred, nice-to-have or bonus list. Of the items the JD leaves unmarked, count its stated minimums (years, degree, licence, clearance) and the role's core skills.
+- **Preferred Qualifications**: Everything else. Generic traits (communication, teamwork, motivation) always go here, even when marked must.
 
 Always say how you split them, so I can correct it.
 
