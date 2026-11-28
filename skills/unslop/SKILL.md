@@ -9,13 +9,13 @@ disable-model-invocation: true
 
 Slop is prose that could be about anything, by anyone, for no reason. The target isn't "sound human." The target is sound like someone who knows exactly what they're saying. Tells change every model generation; causes don't.
 
-**Preserve the author's voice.** Match formality, vocabulary, directness, technical density, quirks. A terse engineer, a lawyer, and a novelist must not converge. Change only what is actually slop.
+**Preserve the author's voice.** Match formality, vocabulary, directness, technical density, quirks. A terse engineer, a lawyer, and a novelist must not converge. Voice means the habits no rule below flags; a flagged habit is slop unless one of the exceptions listed under "Default to the rule" applies.
 
 **Pass quoted material through unchanged.** Direct quotations, code, commands, identifiers, URLs, file paths — anything whose exact wording carries meaning — are not subject to any rule below. Rewriting them to satisfy a style rule is worse than leaving them alone.
 
-**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise. When you break a rule, name the specific problem the deviation solves.
+**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. A flagged habit stays only if the rule itself allows it (for example "the most accurate word" or "term of art"), removing it would lose something specific (a legal term of art, a house heading style the user named), the user says otherwise, or the text is fiction or poetry and the author clearly uses the device on purpose. When you break a rule, name the specific problem the deviation solves.
 
-**Never manufacture specificity. Rule 34 overrides every other rule in this skill.** If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Never invent detail to satisfy a rule.
+**Never manufacture specificity.** Rule 34 overrides every other rule in this skill.
 
 ## Causes
 
@@ -44,7 +44,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 ### Language
 
-7. Flag generic AI vocabulary. Watchlist (refresh as it fades): delve, tapestry, testament, vibrant, robust, leverage, facilitate, enhance, underscore, showcase, crucial, pivotal, landscape (abstract), intricate, interplay, additionally. These are flags, not bans. Remove a word when it's generic, inflated, or replaceable with something more precise. Keep it when it's the most accurate word in context, including established technical usage ("robust estimator," "robust error handling").
+7. Flag generic AI vocabulary. Watchlist: delve, tapestry, robust, leverage, facilitate, enhance, underscore, showcase, crucial, landscape (abstract), intricate, interplay, additionally. These are flags, not bans. Remove a word when it's generic, inflated, or replaceable with something more precise. Keep it when it's the most accurate word in context, including established technical usage ("robust estimator," "robust error handling").
 8. Replace inflated stand-ins for "is" or "has" when they add no meaning. "Serves as," "stands as," "boasts," and "features" are flags, not bans.
 9. No "not just X, but Y." State the point directly.
 10. No forced rule of three. Two items means two.
@@ -53,7 +53,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 ### Style
 
-13. Em dashes: use at most one per paragraph by default. A second dash requires a specific structural purpose (e.g., separating an inserted qualification that would otherwise make the sentence ambiguous). No en dashes or hyphens as dash substitutes.
+13. Em dashes: use at most one per paragraph by default. A second dash requires a specific structural purpose (e.g., separating an inserted qualification that would otherwise make the sentence ambiguous). Don't use an en dash or hyphen in place of an em dash. En dashes in ranges (10–20, 2019–2024) are fine.
 14. Don't use colons as a habitual mid-sentence connector. Keep them when they introduce a list, example, explanation, or closely related second clause.
 15. No boldface on every noun.
 16. No inline headers that restate the line. "**Performance:** Performance improved" becomes prose. A bold lead-in followed by new detail is fine.
@@ -62,7 +62,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 ### Communication artifacts
 
-19. No chatbot phrases. "I hope this helps," "Let me know if," "Of course," "Certainly," "Great question." Delete.
+19. No chatbot phrases. "I hope this helps," "Let me know if you have any questions," "Of course," "Certainly," "Great question." Delete.
 20. No generic cutoff disclaimers. Don't pad a paragraph with "details are limited" or similar phrases. State the actual limitation when it materially affects the claim.
 21. No sycophancy. "You're absolutely right." Respond to the substance.
 
@@ -80,16 +80,16 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 26. Say what it does, not how it feels, in factual or explanatory prose. Name the mechanism, measurement, observable behavior, or concrete claim. Don't replace subjective, literary, or intentionally ambiguous writing merely because it isn't measurable.
 27. Split dense sentences. If the reader backtracks, break the sentence.
-28. Active voice by default. "queries are validated" → "the compiler validates queries." Passive only when the actor is unknown or irrelevant.
-29. Cut adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known. Never invent a measurement.
-30. Plain word over fancy. utilize → use. leverage → use. facilitate → help. numerous → many. in the event that → if.
+28. Active voice by default. "queries are validated by the compiler" → "the compiler validates queries." Passive only when the actor is unknown or irrelevant.
+29. Cut decorative adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known.
+30. Plain word over fancy. utilize → use. numerous → many. in the event that → if.
 
 ### Anti-overcorrection
 
-31. Match the author's density. Don't compress full sentences into fragments or arrows: "Parser rejects invalid input → exit 2 → no write" is compressed, not human. Don't expand terse notes or bullets into full sentences either. Arrow chains and fragments inside otherwise full prose are slop; expand them.
+31. Match the author's density. Don't compress full sentences into fragments or arrows: "Parser rejects invalid input → exit 2 → no write" is compressed, not human. Don't expand terse notes or bullets into full sentences either. Arrow chains and note-style fragments inside otherwise full prose are slop; expand them.
 32. No performative humanity. Vary rhythm because the content varies, not to look human. Don't invent opinions the author didn't state.
 33. No new tics. Don't replace "delve" with a stylized substitute just to avoid a flagged word. If the plain word is flagged, say the plain thing differently or cut the sentence.
-34. Never manufacture specificity. If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Inventing detail to satisfy a rule is worse than leaving the sentence generic. This rule overrides every other instruction in this skill.
+34. Never manufacture specificity. If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Inventing detail to satisfy a rule is worse than leaving the sentence generic.
 
 ### Format normalization
 
@@ -97,16 +97,10 @@ Not AI-tell removal. Apply only when the output target requires it.
 
 35. Straight quotes and apostrophes when outputting to systems that require ASCII (code, terminals, some platforms). Do not apply to prose whose typography is deliberate.
 
-## Final tests
+## Final test
 
 **Transplant test.** Could this paragraph appear unchanged in another document on a different subject? Cut or rewrite. Skip conventional text the genre requires (legal boilerplate, standard README sections, license notices).
-
-**Claim test.** Can you identify the specific claim, mechanism, evidence, or observable fact? If the sentence has an actor, can you identify what the actor does? This works for "IPv6 addresses are 128 bits" (a checkable fact, no actor needed) as well as for "the loader parses the file."
 
 ## Output
 
 Return the rewritten text (if you were given a file path, edit the file in place and return a one-line summary of what changed, plus Notes if any), changing no more than needed to remove the slop, including structure when the slop is structural. Add a short Notes list only if you cut or softened a claim, kept a pattern a rule flags (with the specific problem that deviation solves), or lacked information a fix needed; otherwise no Notes. If the text is already clean, return it unchanged and say so.
-
-## What this skill is not
-
-Not a detector. Not a guarantee. A model applying these rules will still average. The skill raises the floor, not the ceiling. Examples are disposable; causes are not.
