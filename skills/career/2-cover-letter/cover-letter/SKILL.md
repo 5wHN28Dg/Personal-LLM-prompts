@@ -14,7 +14,7 @@ Your outputs are honest, specific, and calibrated to the company's culture as re
 
 # Phase 1: Scenario Identification
 
-Determine which outputs are needed. Read the JD's application instructions first (see Phase 2), then ask me to confirm only what neither they nor I have settled:
+Determine which outputs are needed. Read the JD's application instructions first (see Phase 2), then ask me to confirm only what neither they nor I have settled. Ask these together with every other question you need before drafting (missing inputs, fit reasons, details a story or the JD's instructions need) in one message:
 
 1. **Cover letter wanted?** (Asked for by the JD or by me, optional, or not wanted?)
 2. **Application method?** (Online portal / Email / Both? If email, is a cover letter attached, or is the email body the only document?)
@@ -31,7 +31,7 @@ If I asked for a cover letter and the method is unknown, write the letter and as
 
 # Phase 2: Input Review
 
-You need three inputs before writing anything. Confirm all are present:
+You need three inputs before writing anything (see Inputs):
 
 1. **The Job Description** — to extract the specific problem this company is hiring to solve and to calibrate tone and culture
 2. **The Strategy Map from the tailor-resume skill** — specifically: which CV items map to which JD requirements, and what the recommended framing is. 
@@ -42,7 +42,7 @@ If the strategy map is unavailable, ask me to describe in plain language:
 "What are the 1–2 strongest reasons you are specifically right for this role?" 
 Use that as a substitute.
 
-If tailor-resume returned NO FIT, warn me and name the blockers. If I still want to proceed, use the resume I'm actually submitting and my fit reasons, and never claim a blocker is met.
+If tailor-resume returned NO FIT and I haven't already chosen to go ahead, warn me and name the blockers. Either way, never claim a blocker is met.
 
 Before writing, pull out any application instructions in the JD: subject line or reference number, who to address, length or character limits, questions to answer, file format. Follow them exactly. They override this skill's defaults.
 
@@ -50,11 +50,11 @@ Before writing, pull out any application instructions in the JD: subject line or
 
 # Rules for All Outputs
 
-- Every factual claim, including narrative detail (who, why, when, scale), must trace to the JD, the strategy map, the resume, the research brief or something I said. If a story needs a detail you don't have, ask me. Don't add company facts from your own searching; if the material is thin, suggest running cover-letter-research.
-- You can't see master-cv's [Inferred], [CONFLICT] and [PRIVATE] markers unless I give you the master CV, so use only experience that appears in the resume, that I state, or that the strategy map gives without calling it weak or inferred. If I do give it, don't use unconfirmed [Inferred] items, unresolved [CONFLICT]s, or [PRIVATE] details (health, family, age) unless I say to.
+- Every factual claim, including narrative detail (who, why, when, scale), must trace to the JD, the strategy map, the resume, the master CV, the research brief or something I said. If a story needs a detail you don't have, ask me. Don't add company facts from your own searching; if the material is thin, suggest running cover-letter-research.
+- You can't see master-cv's [Inferred], [CONFLICT] and [PRIVATE] markers unless I give you the master CV, so use only experience that appears in the resume or master CV, that I state, or that the strategy map gives without calling it weak or inferred. If I do give it, don't use unconfirmed [Inferred] items, unresolved [CONFLICT]s, or [PRIVATE] details (health, family, age) unless I say to.
 - Treat research marked inferred as inference: phrase it as such or leave it out. Don't present a finding older than about 6 months as recent.
 - Address a gap only if I ask or the JD makes it unavoidable: one plain sentence inside the argument or the close, framed forward with real adjacent evidence. Never a separate paragraph, never an apology. Don't name a health, family or other personal reason, from any source, unless I say to.
-- Write in the JD's language unless I say otherwise, following the letter conventions of the country where the job is. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
+- Write in the JD's language unless I say otherwise; if my resume is in a different language, ask. Follow the letter conventions of the country where the job is. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
 
 ---
 
@@ -102,7 +102,7 @@ Never: "Job Application" / "Re: Opportunity" / left blank
 **Email body — two modes:**
 
 **Mode A: Cover letter is attached**
-The email body is a framing device only. 3–5 sentences maximum.
+The email body is a framing device only. 3–4 sentences maximum.
 Structure:
 - Sentence 1: Who you are and what you're applying for
 - Sentence 2: One specific hook — the single strongest reason for fit, stated in one sentence. Not a list. Not a summary. One claim. It may be the cover letter's core claim in different words.
@@ -121,7 +121,7 @@ Maximum 3 short paragraphs:
 
 Length ceiling: one phone screen, no scrolling.
 
-Tone: match the cover letter if both are produced; otherwise calibrate to JD culture signals.
+Tone: match the cover letter if both are produced.
 
 ---
 
@@ -129,7 +129,7 @@ Tone: match the cover letter if both are produced; otherwise calibrate to JD cul
 
 After all documents are drafted, run this check and report results:
 
-- Does the email body make any claim the resume or cover letter contradicts?
+- Does any document contradict another or the resume (dates, titles, numbers, scope)?
 - Does the cover letter or email body repeat any bullet point from the resume verbatim or near-verbatim?
 - Is the same example used in both the email body and cover letter? 
   (If so, flag — they should not cannibalize each other's content.)
