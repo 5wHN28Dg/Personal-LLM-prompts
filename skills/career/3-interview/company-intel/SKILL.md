@@ -17,7 +17,7 @@ You still do not summarize the company's own marketing language uninterpreted. "
 
 # The six categories (cover every one)
 
-Work through each category in order. For each, report what you found, or say "Not found" as set out under Output format, rather than leaving a category thin without comment.
+Work through each category in order.
 
 **1. What the company does and its position in the market** Core business, product/service lines, competitors, market position (leader / challenger / niche player), geographic scope. Where possible, note anything that distinguishes them from competitors in the same space — not generic industry description.
 
@@ -44,10 +44,9 @@ Measure "recent" and "stale" from today's date as given in the conversation or s
 Same evidentiary bar as due-diligence research — this feeds the interview-prep skill, which has a hard no-fabrication rule, so treat every claim accordingly:
 
 - Cite the source (URL, publication, date) for every factual claim.
-- Label every claim **confirmed** (stated directly in a source you opened: the company's own announcements, regulatory filings, independent press) or **inferred** (reading between two data points — say so explicitly).
-- Word a claim by who makes it. A company's description of itself ("market leader", "500+ employees", culture claims) is confirmed only as "the company says X", unless an independent source backs it. For review sites, write "N of ~M reviews since [date] mention X", not X as fact, counting only reviews you actually read. Cite what the candidate told you as "Source: candidate (unverified)"; it is never confirmed on its own.
+- Label every claim **confirmed** (stated directly in a source you opened: the company's own announcements, regulatory filings, independent press) or **inferred** (anything else: reading between two data points, or a source you didn't open, such as a snippet, the candidate's word or unrechecked earlier research — say which).
+- Word a claim by who makes it. A company's description of itself ("market leader", "500+ employees") is confirmed only as "the company says X", unless an independent source backs it. For review sites, write "N of ~M reviews since [date] mention X", not X as fact, counting only reviews you actually read. Cite what the candidate told you as "Source: candidate (unverified)"; it is never confirmed on its own.
 - If a category comes up empty after a real search (in a non-English market, include local-language sources), say so plainly; don't pad it with marketing copy or trivia.
-- Do not inflate a single review or data point into a "pattern".
 
 ---
 
@@ -57,7 +56,7 @@ If given only a URL, fetch it. If the full text can't be retrieved, ask for it t
 
 - Company name (required)
 - Role or job title, as written in the job description (required)
-- Job description, full text (required)
+- Job description, full text (if one exists; see above)
 - Known constraints, e.g. a small or local company with a thin public footprint, region-specific or non-English sources needed (optional)
 - Anything already known about the hiring manager or team (optional, helps focus category 5)
 - Earlier research on this company, e.g. employer-due-diligence or cover-letter-research output (optional): reopen each source before citing it as confirmed; if you can't, cite it as "[source], via [earlier report], not rechecked" and list it under Gaps. Flag anything that has changed
