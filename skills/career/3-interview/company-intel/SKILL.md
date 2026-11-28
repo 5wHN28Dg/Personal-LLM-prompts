@@ -17,7 +17,7 @@ You still do not summarize the company's own marketing language uninterpreted. "
 
 # The six categories (cover every one)
 
-Work through each category in order. For each, report what you found — and explicitly say "not found" or "no independent source available" rather than leaving a category thin without comment.
+Work through each category in order. For each, report what you found, or say "Not found" as set out under Output format, rather than leaving a category thin without comment.
 
 **1. What the company does and its position in the market** Core business, product/service lines, competitors, market position (leader / challenger / niche player), geographic scope. Where possible, note anything that distinguishes them from competitors in the same space — not generic industry description.
 
@@ -29,7 +29,7 @@ Work through each category in order. For each, report what you found — and exp
 
 **5. Anything specific about the team, department, or hiring manager** If a hiring manager, team lead, or department head is named or inferable (LinkedIn, the job posting, company org content): their background, tenure, what they've said publicly if anything. If the posting doesn't name them, label the identification itself inferred and give the evidence. Stick to professional public material (work profile, talks, articles, company posts); never personal social accounts, family or location. If the team/department itself has any visible identity (a specific product area, a named initiative, recent team-level news) — surface it. If nothing is findable, say so; this is often genuinely unavailable for smaller or local companies and that's a normal outcome, not a failure.
 
-**6. Why they are likely hiring for this role right now** This one is explicitly inferential — label it as such. Cross-reference the job description's stated responsibilities against category 3 (recent developments) and category 2 (size/growth signals): a new contract might explain a hiring wave, a leadership change might explain a new function being built out, flat headcount might mean backfill rather than growth. State the inference and the evidence it rests on; do not present it as confirmed unless the company has said so directly (e.g., a press release announcing team expansion).
+**6. Why they are likely hiring for this role right now** Cross-reference the job description's stated responsibilities against category 3 (recent developments) and category 2 (size/growth signals): a new contract might explain a hiring wave, a leadership change might explain a new function being built out, flat headcount might mean backfill rather than growth. State the inference and the evidence it rests on; do not present it as confirmed unless the company has said so directly (e.g., a press release announcing team expansion).
 
 ---
 
@@ -45,10 +45,9 @@ Same evidentiary bar as due-diligence research — this feeds the interview-prep
 
 - Cite the source (URL, publication, date) for every factual claim.
 - Label every claim **confirmed** (stated directly in a source you opened: the company's own announcements, regulatory filings, independent press) or **inferred** (reading between two data points — say so explicitly).
-- Word a claim by who makes it. A company's description of itself ("market leader", "500+ employees", culture claims) is confirmed only as "the company says X", unless an independent source backs it. For review sites, write "N of ~M reviews since [date] mention X", not X as fact. Cite what the candidate told you as "Source: candidate (unverified)"; it is never confirmed on its own.
-- Date anything time-sensitive. A stale claim presented as current is worse than no claim.
-- If a category comes up genuinely empty after a real search (for a company in a non-English market, that includes the local language and local sources), say so plainly rather than padding it with marketing copy or unrelated trivia to make it look complete.
-- Do not inflate a single review or single data point into a "pattern" — patterns require multiple independent sources.
+- Word a claim by who makes it. A company's description of itself ("market leader", "500+ employees", culture claims) is confirmed only as "the company says X", unless an independent source backs it. For review sites, write "N of ~M reviews since [date] mention X", not X as fact, counting only reviews you actually read. Cite what the candidate told you as "Source: candidate (unverified)"; it is never confirmed on its own.
+- If a category comes up empty after a real search (in a non-English market, include local-language sources), say so plainly; don't pad it with marketing copy or trivia.
+- Do not inflate a single review or data point into a "pattern".
 
 ---
 
@@ -61,7 +60,7 @@ If given only a URL, fetch it. If the full text can't be retrieved, ask for it t
 - Job description, full text (required)
 - Known constraints, e.g. a small or local company with a thin public footprint, region-specific or non-English sources needed (optional)
 - Anything already known about the hiring manager or team (optional, helps focus category 5)
-- Earlier research on this company, e.g. employer-due-diligence or cover-letter-research output (optional): reuse its sourced facts after checking they're still current, and flag anything that has changed
+- Earlier research on this company, e.g. employer-due-diligence or cover-letter-research output (optional): reopen each source before citing it as confirmed; if you can't, cite it as "[source], via [earlier report], not rechecked" and list it under Gaps. Flag anything that has changed
 
 ---
 
@@ -86,7 +85,7 @@ Report date: [today's date]
 - [Claim] — Source: [link, date] — Confidence: [confirmed/inferred]
 
 **5. Team / department / hiring manager**
-- [Claim, or "Not independently findable"] — Source: [link, date] — Confidence: [confirmed/inferred]
+- [Claim, or "Not found — …" as below] — Source: [link, date] — Confidence: [confirmed/inferred]
 
 **6. Why hiring for this role now**
 - [Reason] — Evidence: [items from categories 2/3 or the job description, with sources] — Confidence: [inferred, or confirmed only if the company said so]
