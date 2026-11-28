@@ -10,6 +10,7 @@ argument-hint: "[films to choose between]"
 I'm going to the cinema and choosing between a few films. Take these from the conversation, attached files, or whatever was passed when this skill was invoked:
 
 - When I'm going (e.g. "tomorrow evening")
+- Where: city or cinema
 - Who with: alone, a date, friends, kids
 - My current state (e.g. tired and want something absorbing, energized and want something big, need a distraction)
 - Runtime preference (e.g. under 2h30)
@@ -20,17 +21,19 @@ The films are required. If more than 5 are given, ask me to cut the list to 5, s
 
 **Do this:**
 
-0. **Check they're showing.** Confirm each film is showing near the date I gave. If one isn't, or has no reviews yet, say so and drop it rather than score it. If fewer than two remain, stop and say why.
+If you can't search the web, say so up front. Then don't drop films for showings or reviews: tell me to check showtimes myself, and label any scores or quotes as remembered, not current.
 
-1. **Search, don't recall.** If you can't search the web, say so up front, and don't present remembered scores or quotes as current. Pull current Rotten Tomatoes critic + audience scores, Letterboxd average, and full-text reviews — not just aggregate percentages. For each film, find and quote/summarize at least one substantive negative review (not just "it was boring") so I can see the real critical fault line, not just the hype.
+0. **Check they're showing.** Confirm each film has showings at or near the place and date I gave, and note its runtime and local age rating. If one isn't showing, say so and drop it. If one has no reviews yet, drop it and suggest /llm-prompts:movie-forecast for it. If I'm going with kids, drop any film their age rules out. If a film is over my runtime limit, flag it and count it against the film, or drop it if I said the limit is firm. If fewer than two remain, stop and say why.
+
+1. **Search, don't recall.** Pull current Rotten Tomatoes Tomatometer and Popcornmeter (audience) scores, Letterboxd average, and full-text reviews — not just aggregate percentages. For each film, find and quote/summarize at least one substantive negative review (not just "it was boring") so I can see the real critical fault line, not just the hype. If no substantive negative review exists, or a score is unavailable or you can't read it, say so (write "n/a" for the score). Never invent or stretch one. Keep every quote and summary, here and later, within my spoiler policy: if a criticism depends on a spoiler, describe it vaguely (e.g. "critics say the ending undercuts the setup").
   
-2. **Flag inflated consensus.** Note where a score looks propped up by franchise loyalty, nostalgia, or recency bias rather than the film's own merits. Flag any critic/audience score gap over ~20% and explain what's driving the split.
+2. **Flag inflated consensus.** Note where a score looks propped up by franchise loyalty, nostalgia, or recency bias rather than the film's own merits. Flag any Tomatometer/Popcornmeter gap over ~20 percentage points and explain what's driving the split.
   
 3. **Score each film 1-5 on these vectors** and present as a markdown table:
   
   - **Big-screen value** (does this need a theater — sound design, scale, cinematography — or is it just as good at home?)
   
-  - **Pacing/emotional fit** for my stated state above
+  - **Pacing/emotional fit** for my stated state and company above
   
   - **Tonal consistency** (commits to its genre vs. identity crisis)
   
