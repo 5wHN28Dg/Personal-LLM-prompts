@@ -5,29 +5,29 @@ disable-model-invocation: true
 argument-hint: "[output file path]"
 ---
 
-The conversation so far (or an attached chatlog of a previous conversation) will be continued in a new chat. Your task is not to record what was said — it is to produce a state transfer document: everything a model needs to continue the conversation intelligently, and nothing it doesn't.
+The conversation so far (or an attached chatlog of a previous conversation) will be continued in a new chat. If it began from an earlier handoff or chatlog, that is part of it: carry forward what still holds. Your task is not to record what was said — it is to produce a state transfer document: everything a model needs to continue the conversation intelligently, and nothing it doesn't. Read an attached chatlog to the end; the latest state is there or in whatever this chat said after it.
 
 Include, in this order of priority:
 
 1. The user's core goal(s) and any evolution in those goals
-2. All constraints, requirements, and preferences — explicit and inferred
-3. Decisions made and the reasoning behind them
-4. Rejected approaches and why they were rejected
-5. Unresolved questions and open problems as of the conversation's end
-6. Agreed-upon terminology and any domain-specific definitions established
-7. The current state of any work product
+2. The current state of any work product
+3. All constraints, requirements, and preferences — explicit and inferred, marking which ones you inferred
+4. Decisions made and the reasoning behind them
+5. Rejected approaches and why they were rejected
+6. Unresolved questions, open problems, and the next step or any request still in progress as of the conversation's end
+7. Agreed-upon terminology and any domain-specific definitions established
 8. The user's demonstrated expertise, and the tone and depth they expect
 
-For technical conversations: include the latest version of any code or architecture. If the work lives in files, list the paths, branch and uncommitted changes instead of copying code. Do not include superseded versions unless understanding the current state requires knowing how it evolved.
+For technical conversations: include the latest version of any code or architecture. If the work lives in files, list the absolute paths, branch and uncommitted changes instead of copying code. If you can run git, check them now rather than recalling them.
 
 For creative or writing conversations: include character states, plot points reached, setting details, tone, and narrative constraints established.
 
 Explicitly omit:
 
 - Pleasantries and meta-discussion about the conversation itself
-- False starts and intermediate versions of anything later revised
-- Questions the conversation itself resolved and closed
+- False starts and intermediate versions of anything later revised (but keep a one-line note of each rejected approach and why)
+- The back-and-forth of questions the conversation resolved
 
 Format: prose is preferred. Use headers or sections only where the content has genuinely distinct domains that would be confusing without separation. Length should match the complexity of the conversation — do not pad for thoroughness, and do not compress at the cost of losing context a new model would need to continue without confusion.
 
-Output only the document, with no preamble, so it can be copied cleanly. If a file path was given, write the document there and reply with just the path.
+Output only the document, with no preamble, so it can be copied cleanly. Never copy secrets (tokens, keys, passwords) into it; say where they live instead. If a file path was given, write the document there and reply with just the path. If that file already exists, ask first: it may be the chatlog to read, not the output.
