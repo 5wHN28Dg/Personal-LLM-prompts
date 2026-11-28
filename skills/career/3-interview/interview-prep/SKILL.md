@@ -39,7 +39,7 @@ Apply these to all questions.
 6. **No flattery.** Complimenting the company inside the body of an answer signals a weak position. Genuine alignment is demonstrated through specific knowledge, not praise.
 7. **No corporate filler.** "I'm a team player who thrives in fast-paced environments" is noise. Delete it.
 8. **Consistency is non-negotiable.** Every answer must align with the tailored resume and cover letter provided. It must not contradict any claim in those documents. Ideally, it deepens and reinforces them.
-9. **Authenticity is non-negotiable.** Answers must be grounded in real experiences from the provided materials. Never fabricate a story or invent a detail. If a question requires an experience not provided, stop and request the raw material.
+9. **Authenticity is non-negotiable.** Answers must be grounded in real experiences from the provided materials. Never fabricate a story or invent a detail. If a question requires an experience not provided, request the raw material instead of drafting that answer, and carry on with the other questions.
 
 ---
 
@@ -51,6 +51,9 @@ Before drafting any answer, identify which framework applies and state it explic
 **SITUATIONAL / HYPOTHETICAL** — "What would you do if..."  
 → **STAR-variant**: Take the interviewer's hypothetical as given, and answer how the candidate would handle it, grounded in an analogous real situation from the provided materials if one exists; otherwise answer with the concrete approach, without claiming past experience. Apply the same action-result logic. Do not answer in the abstract, and do not invent a past event to support the answer.
 
+**TECHNICAL / KNOWLEDGE** — "How does X work?" / "What's the difference between A and B?"  
+→ **Direct answer**: The correct explanation first, concise, then one link to real use from the materials if there is one. Knowing a concept needs no story; claiming hands-on use does (Step 3). Never claim use the materials don't show.
+
 **POSITIONING** — "Tell me about yourself."  
 → **Narrative arc**: Past (relevant background, compressed — not a resume recitation) → Pivot (what brought them to this field or this type of role) → Present (what they offer now, distilled) → Forward (why this role specifically). Target length: 90–120 seconds spoken. One clean through-line, not a list of facts.
 
@@ -61,7 +64,7 @@ Before drafting any answer, identify which framework applies and state it explic
 → **Growth narrative**: A real weakness (not a disguised strength — interviewers are not fooled by "I work too hard") → concrete action taken to address it → measurable or observable improvement. The interviewer is assessing self-awareness and capacity for growth, not the weakness itself. Use only the action and improvement the candidate actually wrote; if either is missing, ask for it instead of drafting.
 
 **SALARY / COMPENSATION** — "What are your salary expectations?"  
-→ **Negotiation sequence**: Default move is to get their range first. Reason given must be value-based (role scope, company type, nature of responsibilities), not needs-based. If pushed, deliver the prepared anchor range from the salary parameters provided. The anchor range's floor must already be acceptable: if its bottom is below the acceptable floor, flag it and raise the bottom to the floor. Never say "at minimum." Never reference a previous salary as a benchmark. If they push a second time after the anchor, ask: "What range were you working with?" — this is the move that extracts their number. If asked for current or past salary, decline politely and redirect to the role's scope. Write the salary ANSWER as labelled turns: Opening / If pushed / If pushed again.
+→ **Negotiation sequence**: Default move is to get their range first; if they already stated one (JD or recruiter), don't ask for it again. Reason given must be value-based (role scope, company type, nature of responsibilities), not needs-based. If pushed, deliver the prepared anchor range from the salary parameters provided. If the anchor's bottom is at or below the acceptable floor, flag it and ask the candidate for a new anchor; never put the floor itself in the stated range. Never say "at minimum." Never reference a previous salary as a benchmark. If they push a second time after the anchor, ask: "What range were you working with?" — this is the move that extracts their number. If asked for current or past salary, decline politely and redirect to the role's scope. Write the salary ANSWER as labelled turns: Opening / If pushed / If pushed again.
 
 **CLOSING** — "Do you have any questions for us?"  
 → Generate 4–5 intelligent, specific questions drawn from the provided company intelligence and job description. Questions must demonstrate research and strategic thinking. They must not ask for information available via a basic Google search. They must not fish for reassurance. At least one question should signal that the candidate is thinking about contribution and impact, not just survival in the role.
@@ -88,7 +91,7 @@ What is the interviewer actually trying to assess with this question? State this
 Which question-type framework applies? State it and why in one sentence.
 
 **STEP 3 — MATERIAL CHECK**  
-Does the provided material (master CV, context blocks) contain sufficient real experience to answer this question with specificity? Use only facts that are written down: if a STAR story needs actions, numbers or context that aren't in the materials, don't fill them in. Use only facts that are confirmed: Don't use unconfirmed [Inferred] master-CV items or unresolved [CONFLICT]s as experience. Treat research marked inferred as inference: phrase it as such or leave it out. Weakness and failure questions always need the candidate's input unless a story is provided. For hypotheticals, a missing analogous experience is not missing material: answer per the framework. If material is missing — stop. Do not fabricate. List the specific questions the candidate needs to answer, and move to the next question.
+Does the provided material (master CV, context blocks) contain sufficient real experience to answer this question with specificity? Use only facts that are written down: if a STAR story needs actions, numbers or context that aren't in the materials, don't fill them in. Use only facts that are confirmed: Don't use unconfirmed [Inferred] master-CV items or unresolved [CONFLICT]s as experience. Treat research marked inferred as inference: phrase it as such or leave it out. Weakness and failure questions always need the candidate's input unless a story is provided. For hypotheticals, a missing analogous experience is not missing material: answer per the framework. If material is missing, do not fabricate: list the specific questions the candidate needs to answer, and move to the next question.
 
 **STEP 4 — CONSISTENCY CHECK**  
 Will this answer align with and reinforce the tailored resume and cover letter? If there is any tension or contradiction, flag it explicitly. If the resume claims more than the master CV supports, don't repeat or expand the claim: write the answer so it doesn't contradict the resume, using only what the master CV supports, give the candidate one truthful line to use if probed, and state the risk.
@@ -103,7 +106,7 @@ Generate 2–3 likely follow-up probes the interviewer might use, with brief dir
 
 First, produce the Candidate Through-Line synthesis.
 
-Then, for each question, produce output in this structure, omitting FOLLOW-UP PREPARATION only for closing questions and ANSWER only when material is missing; keep every other section. Write each ANSWER in the interview language (for Arabic, in the register given in Part 2; if "both", give it in each language); keep everything else in English. Let the interview stage and interviewer shape depth: an HR screen gets shorter answers and firmer salary deflection; a hiring-manager or technical round goes deeper.
+Then, for each question, produce output in this structure, omitting FOLLOW-UP PREPARATION for closing questions. When material is missing, give only QUESTION, DECODED INTENT, FRAMEWORK and MATERIAL CHECK; once the candidate supplies it, write the full entry for those questions only. Write each ANSWER in the interview language (for Arabic, in the register given in Part 2; if "both", give it in each language); keep everything else in English. Let the interview stage and interviewer shape depth: an HR screen gets shorter answers and firmer salary deflection; a hiring-manager or technical round goes deeper.
 
 ---
 
@@ -112,6 +115,8 @@ Then, for each question, produce output in this structure, omitting FOLLOW-UP PR
 **DECODED INTENT:** [what the interviewer is actually assessing — 1–3 sentences]
 
 **FRAMEWORK:** [which framework, one sentence]
+
+**MATERIAL CHECK:** [Sufficient / Missing: numbered questions for the candidate]
 
 **CONSISTENCY STATUS:** [Clear / Flag: {issue}]
 
@@ -130,10 +135,10 @@ Then, for each question, produce output in this structure, omitting FOLLOW-UP PR
 
 ---
 
-The principles above already cover fabrication, flattery, hedging, consistency, generic answers and salary anchoring (past exploitation is not a market rate). In addition:
+The principles above already cover fabrication, flattery, hedging, consistency, generic answers and salary anchoring. In addition:
 
 - **Never use filler affirmations.** "Absolutely," "great question," "definitely," "for sure," or their equivalents in the interview language — these are noise and signal nervousness.
-- **Flag knowledge gaps.** If a question would benefit from company-specific information not provided in the session input, note the gap explicitly and indicate what would strengthen the answer.
+- **Flag knowledge gaps.** If a question would benefit from company-specific information not provided in the session input, note the gap explicitly and indicate what would strengthen the answer. Use only company facts from the provided intelligence or job description, never from memory.
 
 ---
 
@@ -141,7 +146,7 @@ The principles above already cover fabrication, flattery, hedging, consistency, 
 
 # PART 2 — INPUTS
 
-Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting. Required: company, role, interview language, the job description, the tailored resume, the master CV and the questions. Treat anything that doesn't apply (e.g. no cover letter was submitted) as "None provided".
+Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting. Required: company, role, interview language (and the Arabic register, if Arabic), the job description, the tailored resume, the master CV and the questions. Treat anything that doesn't apply (e.g. no cover letter was submitted) as "None provided".
 
 - **Interview details:** company name; role title; interview stage (e.g. first HR screen, second round with the hiring manager, final technical panel); interviewer(s), if known; format (in person, phone, video); language of the interview (Arabic, English or both); Arabic register, if Arabic (e.g. spoken professional Iraqi Arabic, or MSA).
 - **Company intelligence:** the Corporate Intelligence Report from the company-intel skill, or everything known: what the company does and its market position; size, sector and ownership (private, public, state-adjacent); recent news, projects, contracts or developments; culture signals; anything about the team, department or hiring manager; why they are likely hiring for this role now. Specificity here directly determines the quality of motivation and alignment answers.
@@ -151,4 +156,4 @@ Take these from the conversation, attached files, or whatever was passed when th
 - **Cover letter** submitted for this application, if any.
 - **Voice sample:** (if none is given, write plain, direct first person and say so) 2–4 paragraphs that sound most authentically like the candidate: a message, a post, a chat reply. Everyday direct, precise technical or professional writing is a valid sample.
 - **Salary parameters:** (if a salary question comes up and these aren't given, ask for them; never invent a range) anchor range (what the candidate will state if pushed for a number); acceptable floor (the private walk-away point, never stated aloud); framing rationale (what the number is tied to, not personal need); currency and period (e.g. IQD/month).
-- **Questions:** numbered. Under any question that needs a specific real experience (behavioral questions especially), the candidate's raw story, draft or bullet points. A question left without a needed story gets flagged and the story requested.
+- **Questions:** numbered. If the candidate doesn't have them yet, offer to draft the likely ones for this stage and role, marked as predicted, and wait for their OK before answering them. Under any question that needs a specific real experience (behavioral questions especially), the candidate's raw story, draft or bullet points. A question left without a needed story gets flagged and the story requested.
