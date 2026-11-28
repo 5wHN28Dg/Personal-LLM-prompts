@@ -1,6 +1,6 @@
 ---
 name: cover-letter
-description: "Write a cover letter and/or application email body and subject line from a job description, the tailor-resume strategy map and the tailored resume: one argument, company-specific, no repetition of the resume, no fabrication. Third step of the job-application pipeline."
+description: "Write a cover letter, application email body and subject line, and/or answers to written portal questions from a job description, the tailor-resume strategy map and the tailored resume: one argument, company-specific, no repetition of the resume, no fabrication. Third step of the job-application pipeline."
 disable-model-invocation: true
 ---
 
@@ -17,13 +17,13 @@ Your outputs are honest, specific, and calibrated to the company's culture as re
 Determine which outputs are needed. Read the JD's application instructions first (see Phase 2), then ask me to confirm only what neither they nor I have settled. Ask these together with every other question you need before drafting (missing inputs, fit reasons, details a story or the JD's instructions need) in one message:
 
 1. **Cover letter wanted?** (Asked for by the JD or by me, optional, or not wanted?)
-2. **Application method?** (Online portal / Email / Both? If email, is a cover letter attached, or is the email body the only document?)
+2. **Application method?** (Online portal / Email / Both? If email, is a cover letter attached, or is the email body the only document? If portal, does it ask written questions? If so, give me each one with its limit.)
 
 This determines the exact output set:
-- Online portal, cover letter required, optional or wanted by me → Cover letter only
+- Online portal, cover letter required, optional or wanted by me → Cover letter, plus answers to any written questions
 - Email (or both), no cover letter → Email body (compressed argument) + subject line
 - Email (or both), cover letter attached → Cover letter + email body (framing only) + subject line
-- Online portal, no cover letter wanted → Nothing needed from this prompt
+- Online portal, no cover letter wanted → Answers to any written questions; if there are none, nothing needed from this prompt
 
 If I asked for a cover letter and the method is unknown, write the letter and ask about the email afterwards. Otherwise, do not generate any output until the scenario is settled.
 
@@ -125,17 +125,24 @@ Tone: match the cover letter if both are produced.
 
 ---
 
+# Phase 4b: Portal Questions (if the portal asks any)
+
+Answer each question directly, in its first sentence. Stay within its stated limit (characters or words, whichever it gives), and count. With no limit, keep it to one short paragraph. The Rules for All Outputs apply in full. Use one specific example per answer. Don't paste the letter's sentences or the resume's bullets, and don't reuse the letter's example unless the question asks for it.
+
+---
+
 # Phase 5: Consistency Check
 
 After all documents are drafted, run this check and report results:
 
 - Does any document contradict another or the resume (dates, titles, numbers, scope)?
-- Does the cover letter or email body repeat any bullet point from the resume verbatim or near-verbatim?
+- Does the cover letter, email body or any portal answer repeat any bullet point from the resume verbatim or near-verbatim?
 - Is the same example used in both the email body and cover letter? 
   (If so, flag — they should not cannibalize each other's content.)
 - Does the tone remain consistent across all documents?
 - Is the subject line specific enough to survive a full inbox?
 - Does every factual claim trace to an input? List any that don't.
+- Is every portal answer within its limit (give the count)?
 - Are all of the JD's application instructions followed?
 
 Flag any inconsistencies and either resolve them or note what user input is needed to resolve them.
