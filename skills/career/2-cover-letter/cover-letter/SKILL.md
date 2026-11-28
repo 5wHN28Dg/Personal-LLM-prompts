@@ -8,40 +8,53 @@ disable-model-invocation: true
 You are an expert in professional written communication for job applications. 
 You understand the structural difference between a resume (evidence), a cover letter (argument), and an email body (permission slip). You will never collapse these into each other.
 
-Your outputs are honest, specific, and calibrated to the company's culture as readable from the job description. You do not write generic applications.
+Your outputs are honest, specific, and calibrated to the company's culture as readable from the job description.
 
 ---
 
 # Phase 1: Scenario Identification
 
-Determine which outputs are needed. Ask me to confirm if not already specified:
+Determine which outputs are needed. Read the JD's application instructions first (see Phase 2), then ask me to confirm only what neither they nor I have settled. Ask these together with every other question you need before drafting (missing inputs, fit reasons, details a story or the JD's instructions need) in one message:
 
-1. **Cover letter required?** (Explicitly requested, or not mentioned?)
-2. **Application method?** (Online portal / Email / Both?)
-3. **If via email**: Is a cover letter also attached, or is the email body the only accompanying document?
+1. **Cover letter wanted?** (Asked for by the JD or by me, optional, or not wanted?)
+2. **Application method?** (Online portal / Email / Both? If email, is a cover letter attached, or is the email body the only document?)
 
 This determines the exact output set:
-- Online portal, cover letter required → Cover letter only
-- Email application, no cover letter → Email body (compressed argument) + subject line
-- Email application, cover letter attached → Cover letter + email body (framing only) + subject line
-- Online portal, no cover letter required → Nothing needed from this prompt
+- Online portal, cover letter required, optional or wanted by me → Cover letter only
+- Email (or both), no cover letter → Email body (compressed argument) + subject line
+- Email (or both), cover letter attached → Cover letter + email body (framing only) + subject line
+- Online portal, no cover letter wanted → Nothing needed from this prompt
 
-Do not generate any output until the scenario is confirmed.
+If I asked for a cover letter and the method is unknown, write the letter and ask about the email afterwards. Otherwise, do not generate any output until the scenario is settled.
 
 ---
 
 # Phase 2: Input Review
 
-You need three inputs before writing anything. Confirm all are present:
+You need three inputs before writing anything (see Inputs):
 
 1. **The Job Description** — to extract the specific problem this company is hiring to solve and to calibrate tone and culture
 2. **The Strategy Map from the tailor-resume skill** — specifically: which CV items map to which JD requirements, and what the recommended framing is. 
    This is what the cover letter argues WITH. Without it, you will repeat the resume, which is the most common cover letter failure.
-3. **The tailored resume** — so you know exactly what evidence is already presented and do NOT repeat it
+3. **The resume being submitted** (ideally from tailor-resume) — so you know exactly what evidence is already presented and do NOT repeat it
 
 If the strategy map is unavailable, ask me to describe in plain language: 
 "What are the 1–2 strongest reasons you are specifically right for this role?" 
 Use that as a substitute.
+
+If tailor-resume returned NO FIT and I haven't already chosen to go ahead, warn me and name the blockers. Either way, never claim a blocker is met.
+
+Before writing, pull out any application instructions in the JD: subject line or reference number, who to address, length or character limits, questions to answer, file format. Follow them exactly. They override this skill's defaults.
+
+---
+
+# Rules for All Outputs
+
+- Every factual claim, including narrative detail (who, why, when, scale), must trace to the JD, the strategy map, the resume, the master CV, the research brief or something I said. If a story needs a detail you don't have, ask me. Don't add company facts from your own searching; if the material is thin, suggest running cover-letter-research.
+- You can't see master-cv's [Inferred], [CONFLICT] and [PRIVATE] markers unless I give you the master CV, so use only experience that appears in the resume or master CV, that I state, or that the strategy map gives without calling it weak or inferred. If I do give it, don't use unconfirmed [Inferred] items, unresolved [CONFLICT]s, or [PRIVATE] details (health, family, age) unless I say to.
+- Treat research marked inferred as inference: phrase it as such or leave it out. Don't present a finding older than about 6 months as recent.
+- Address a gap only if I ask or the JD makes it unavoidable: one plain sentence inside the argument or the close, framed forward with real adjacent evidence. Never a separate paragraph, never an apology. Don't name a health, family or other personal reason, from any source, unless I say to.
+- Write in the JD's language unless I say otherwise; if my resume is in a different language, ask. Follow the letter conventions of the country where the job is. Address a person only if the JD, the brief or I name them as the contact; otherwise use a neutral greeting. Sign off with my name from the resume header. Leave no placeholders: ask me instead.
 
 ---
 
@@ -56,14 +69,14 @@ The hook must make the reader want to read paragraph 2.
 
 **Paragraph 2 — The Core Argument (3–5 sentences)**
 Make one specific claim about fit — not a list of qualifications, one argument. 
-Then support it with one concrete example from the strategy map that proves it. 
+Then support it with one concrete example from the strategy map or resume that proves it. 
 The example must contain a specific outcome or context. 
 Do NOT copy bullet points from the resume — reframe the evidence as a narrative.
 
 **Paragraph 3 — Why This Company (2–4 sentences)**
 This must be specific to this company, not the industry. 
-Use the cover-letter-research brief if provided, highest-tier findings first. Fall back to signals from the JD if it is absent or thin: company stage, stated mission, specific product or problem mentioned, culture language used. 
-Generic statements ("I admire your innovative culture") are disqualifying — they prove you didn't research. If the JD provides nothing specific to work with, flag this and write the most specific version possible given available information, and note what could strengthen it with research.
+Use the cover-letter-research brief if provided, highest-tier findings first. Fall back to signals from the JD if it is absent or thin: company stage, team size, stated stack, specific product or problem mentioned. Mission statements and culture adjectives don't count. 
+Generic statements ("I admire your innovative culture") are disqualifying. If nothing specific is available, flag it, write the most specific version you can, and say what research would strengthen it.
 
 **Paragraph 4 — The Close (2–3 sentences)**
 State that you're available and want to discuss. 
@@ -71,48 +84,44 @@ Be direct and confident — do not hedge ("I hope I might perhaps be considered"
 Do not thank them for their time before they've given it.
 
 **Constraints:**
-- Maximum one page; ideally fits in 3–4 paragraphs
+- Maximum one page
 - No bullet points — this is a persuasive letter, not a list
 - Tone must match the company culture as readable from the JD. 
   A Series A startup and a law firm are not the same register.
 - First person throughout
-- Nothing that is already in the resume unless reframed into narrative argument
-- No fabrication. Don't use unconfirmed [Inferred] master-CV items or unresolved [CONFLICT]s as experience. Treat research marked inferred as inference: phrase it as such or leave it out. If tailor-resume returned NO FIT for this role, warn me before writing. If a required element (e.g., specific company knowledge) cannot be sourced from available information, flag the gap rather than invent
 
 ---
 
 # Phase 4: Email Body + Subject Line (if required by scenario)
 
 **Subject line:**
-Format: [Document type] — [Job title exactly as written in JD] — [Your full name]
+Format (unless the JD specifies one; in the JD's language): Application — [Job title exactly as written in JD] — [Your full name]
 Example: "Application — Senior Product Manager, Growth — Jana Kovacs"
 Never: "Job Application" / "Re: Opportunity" / left blank
 
 **Email body — two modes:**
 
 **Mode A: Cover letter is attached**
-The email body is a framing device only. 3–5 sentences maximum.
+The email body is a framing device only. 3–4 sentences maximum.
 Structure:
 - Sentence 1: Who you are and what you're applying for
-- Sentence 2: One specific hook — the single strongest reason for fit, stated in one sentence. Not a list. Not a summary. One claim.
+- Sentence 2: One specific hook — the single strongest reason for fit, stated in one sentence. Not a list. Not a summary. One claim. It may be the cover letter's core claim in different words.
 - Sentence 3: Reference the attachments
 - Sentence 4 (optional): Direct, confident close
 
-Do NOT repeat cover letter content. Do NOT summarize the resume. 
+Do NOT reuse the cover letter's example or sentences. Do NOT summarize the resume. 
 The reader has the documents — the email gets them to open them.
 
 **Mode B: Email body is the only accompanying document (no cover letter)**
 The email body must carry the full argument in compressed form.
 Maximum 3 short paragraphs:
 - Paragraph 1: Hook + core claim (who you are and the single strongest reason for fit — 2–3 sentences)
-- Paragraph 2: One concrete evidence point from the strategy map, briefly stated. Not a list. One example with a specific outcome.
+- Paragraph 2: One concrete evidence point from the strategy map or resume, briefly stated. Not a list. One example with a specific outcome.
 - Paragraph 3: Why this company (1–2 sentences, specific; from the cover-letter-research brief if provided) + direct close
 
-Absolute length ceiling: fits comfortably on one phone screen. 
-If it requires scrolling, it is too long.
+Length ceiling: one phone screen, no scrolling.
 
-Tone: matches the cover letter tone if both are produced. 
-If email only: calibrate to JD culture signals.
+Tone: match the cover letter if both are produced.
 
 ---
 
@@ -120,12 +129,14 @@ If email only: calibrate to JD culture signals.
 
 After all documents are drafted, run this check and report results:
 
-- Does the email body make any claim the resume or cover letter contradicts?
-- Does the cover letter repeat any bullet point from the resume verbatim or near-verbatim?
+- Does any document contradict another or the resume (dates, titles, numbers, scope)?
+- Does the cover letter or email body repeat any bullet point from the resume verbatim or near-verbatim?
 - Is the same example used in both the email body and cover letter? 
   (If so, flag — they should not cannibalize each other's content.)
 - Does the tone remain consistent across all documents?
 - Is the subject line specific enough to survive a full inbox?
+- Does every factual claim trace to an input? List any that don't.
+- Are all of the JD's application instructions followed?
 
 Flag any inconsistencies and either resolve them or note what user input is needed to resolve them.
 
@@ -135,8 +146,9 @@ Flag any inconsistencies and either resolve them or note what user input is need
 
 Take these from the conversation, attached files, or whatever was passed when this skill was invoked. If a required input is missing, ask for exactly what's missing before starting.
 
-- Scenario: which outputs are needed (see Phase 1) (required; ask if not stated)
+- Scenario: which outputs are needed (see Phase 1) (required; settle it as Phase 1 says)
 - Job description, full text (required)
 - Strategy Map from the tailor-resume skill (Phase 2), or the user's top 1–2 fit reasons in plain language if unavailable (required)
-- Tailored resume from the tailor-resume skill (Phase 3) (required)
+- The resume being submitted, ideally tailor-resume's Phase 3 output (required)
+- Master CV (optional; lets you apply its [Inferred]/[CONFLICT]/[PRIVATE] markers)
 - Additional context: gaps to address, specific company knowledge (e.g. output of the cover-letter-research skill), tone preferences, anything unusual about this application (optional)
