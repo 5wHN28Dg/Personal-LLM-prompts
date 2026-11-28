@@ -9,11 +9,11 @@ disable-model-invocation: true
 
 Slop is prose that could be about anything, by anyone, for no reason. The target isn't "sound human." The target is sound like someone who knows exactly what they're saying. Tells change every model generation; causes don't.
 
-**Preserve the author's voice.** Match formality, vocabulary, directness, technical density, quirks. A terse engineer, a lawyer, and a novelist must not converge. Voice means the habits no rule below flags; a flagged habit is slop unless an exception under "Default to the rule" applies.
+**Preserve the author's voice.** Match formality, vocabulary, directness, technical density, quirks. A terse engineer, a lawyer, and a novelist must not converge. Voice means the habits no rule below flags; a flagged habit is slop unless one of the exceptions listed under "Default to the rule" applies.
 
 **Pass quoted material through unchanged.** Direct quotations, code, commands, identifiers, URLs, file paths — anything whose exact wording carries meaning — are not subject to any rule below. Rewriting them to satisfy a style rule is worse than leaving them alone.
 
-**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise, or the text is fiction or poetry and the author clearly uses the device on purpose. When you break a rule, name the specific problem the deviation solves.
+**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. A flagged habit stays only if the rule itself allows it (for example "the most accurate word" or "term of art"), removing it would lose something specific (a legal term of art, a house heading style the user named), the user says otherwise, or the text is fiction or poetry and the author clearly uses the device on purpose. When you break a rule, name the specific problem the deviation solves.
 
 **Never manufacture specificity.** Rule 34 overrides every other rule in this skill.
 
@@ -53,7 +53,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 
 ### Style
 
-13. Em dashes: use at most one per paragraph by default. A second dash requires a specific structural purpose (e.g., separating an inserted qualification that would otherwise make the sentence ambiguous). No en dashes or hyphens as dash substitutes.
+13. Em dashes: use at most one per paragraph by default. A second dash requires a specific structural purpose (e.g., separating an inserted qualification that would otherwise make the sentence ambiguous). Don't use an en dash or hyphen in place of an em dash. En dashes in ranges (10–20, 2019–2024) are fine.
 14. Don't use colons as a habitual mid-sentence connector. Keep them when they introduce a list, example, explanation, or closely related second clause.
 15. No boldface on every noun.
 16. No inline headers that restate the line. "**Performance:** Performance improved" becomes prose. A bold lead-in followed by new detail is fine.
@@ -81,12 +81,12 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 26. Say what it does, not how it feels, in factual or explanatory prose. Name the mechanism, measurement, observable behavior, or concrete claim. Don't replace subjective, literary, or intentionally ambiguous writing merely because it isn't measurable.
 27. Split dense sentences. If the reader backtracks, break the sentence.
 28. Active voice by default. "queries are validated by the compiler" → "the compiler validates queries." Passive only when the actor is unknown or irrelevant.
-29. Cut decorative adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known. Never invent a measurement.
+29. Cut decorative adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known.
 30. Plain word over fancy. utilize → use. numerous → many. in the event that → if.
 
 ### Anti-overcorrection
 
-31. Match the author's density. Don't compress full sentences into fragments or arrows: "Parser rejects invalid input → exit 2 → no write" is compressed, not human. Don't expand terse notes or bullets into full sentences either. Arrow chains and fragments inside otherwise full prose are slop; expand them.
+31. Match the author's density. Don't compress full sentences into fragments or arrows: "Parser rejects invalid input → exit 2 → no write" is compressed, not human. Don't expand terse notes or bullets into full sentences either. Arrow chains and note-style fragments inside otherwise full prose are slop; expand them.
 32. No performative humanity. Vary rhythm because the content varies, not to look human. Don't invent opinions the author didn't state.
 33. No new tics. Don't replace "delve" with a stylized substitute just to avoid a flagged word. If the plain word is flagged, say the plain thing differently or cut the sentence.
 34. Never manufacture specificity. If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Inventing detail to satisfy a rule is worse than leaving the sentence generic.
@@ -97,11 +97,9 @@ Not AI-tell removal. Apply only when the output target requires it.
 
 35. Straight quotes and apostrophes when outputting to systems that require ASCII (code, terminals, some platforms). Do not apply to prose whose typography is deliberate.
 
-## Final tests
+## Final test
 
 **Transplant test.** Could this paragraph appear unchanged in another document on a different subject? Cut or rewrite. Skip conventional text the genre requires (legal boilerplate, standard README sections, license notices).
-
-**Claim test.** Can you identify the specific claim, mechanism, evidence, or observable fact? If the sentence has an actor, can you identify what the actor does? This works for "IPv6 addresses are 128 bits" (a checkable fact, no actor needed) as well as for "the loader parses the file."
 
 ## Output
 
