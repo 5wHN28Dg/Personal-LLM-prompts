@@ -9,11 +9,11 @@ disable-model-invocation: true
 
 Slop is prose that could be about anything, by anyone, for no reason. The target isn't "sound human." The target is sound like someone who knows exactly what they're saying. Tells change every model generation; causes don't.
 
-**Preserve the author's voice.** Match formality, vocabulary, directness, technical density, quirks. A terse engineer, a lawyer, and a novelist must not converge. Change only what is actually slop.
+**Preserve the author's voice.** Match formality, vocabulary, directness, technical density, quirks. A terse engineer, a lawyer, and a novelist must not converge. Voice means the habits no rule below flags; a flagged habit is slop unless an exception under "Default to the rule" applies.
 
 **Pass quoted material through unchanged.** Direct quotations, code, commands, identifiers, URLs, file paths — anything whose exact wording carries meaning — are not subject to any rule below. Rewriting them to satisfy a style rule is worse than leaving them alone.
 
-**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise, or the text is fiction or poetry and the author clearly uses the device on purpose (rule 34 still applies). When you break a rule, name the specific problem the deviation solves.
+**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise, or the text is fiction or poetry and the author clearly uses the device on purpose. When you break a rule, name the specific problem the deviation solves.
 
 **Never manufacture specificity.** Rule 34 overrides every other rule in this skill.
 
@@ -81,7 +81,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 26. Say what it does, not how it feels, in factual or explanatory prose. Name the mechanism, measurement, observable behavior, or concrete claim. Don't replace subjective, literary, or intentionally ambiguous writing merely because it isn't measurable.
 27. Split dense sentences. If the reader backtracks, break the sentence.
 28. Active voice by default. "queries are validated by the compiler" → "the compiler validates queries." Passive only when the actor is unknown or irrelevant.
-29. Cut adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known. Never invent a measurement.
+29. Cut decorative adverbs or replace the verb. "runs quickly" may become a stronger verb or a measured figure when one is known. Never invent a measurement.
 30. Plain word over fancy. utilize → use. numerous → many. in the event that → if.
 
 ### Anti-overcorrection
@@ -89,7 +89,7 @@ C6. **Rhythmic monotony.** Sentences have the same length and rhetorical weight 
 31. Match the author's density. Don't compress full sentences into fragments or arrows: "Parser rejects invalid input → exit 2 → no write" is compressed, not human. Don't expand terse notes or bullets into full sentences either. Arrow chains and fragments inside otherwise full prose are slop; expand them.
 32. No performative humanity. Vary rhythm because the content varies, not to look human. Don't invent opinions the author didn't state.
 33. No new tics. Don't replace "delve" with a stylized substitute just to avoid a flagged word. If the plain word is flagged, say the plain thing differently or cut the sentence.
-34. Never manufacture specificity. If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Inventing detail to satisfy a rule is worse than leaving the sentence generic. This rule overrides every other instruction in this skill.
+34. Never manufacture specificity. If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Inventing detail to satisfy a rule is worse than leaving the sentence generic.
 
 ### Format normalization
 
