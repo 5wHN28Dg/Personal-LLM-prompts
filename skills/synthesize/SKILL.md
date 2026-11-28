@@ -44,14 +44,14 @@ Identify claims where sources genuinely disagree or contradict each other. For e
 
 - State what is being disputed
 - State each position and who holds it
-- Identify whether the disagreement is: (a) empirical — a factual dispute that evidence could resolve, (b) definitional — the sources are using the same word to mean different things, or (c) values-based — the sources prioritize different things, so both can be correct given their priors
+- Identify whether the disagreement is: (a) empirical — a factual dispute that evidence could resolve, (b) definitional — the sources are using the same word to mean different things, (c) values-based — the sources prioritize different things, so both can be correct given their priors, or (d) scope — the sources assume different situations (platform, scale, version), so each can hold under its own conditions; resolve it by stating when each holds
 
 Format:
 [Disputed Point]
 
 - Position A: [claim] → [Source]
 - Position B: [claim] → [Source]
-- Dispute type: [empirical / definitional / values-based]
+- Dispute type: [empirical / definitional / values-based / scope]
 - Note: [any clarifying observation]
 
 ---
@@ -76,7 +76,7 @@ Write a single, coherent synthesis of the topic that:
 4. Does not paper over real tensions — if something is genuinely unresolved, say so explicitly
 5. Is written as a self-contained reference document: someone who has never seen the original takes should be able to read it and have a complete, accurate picture
 
-In the synthesis, name the source only for disputed or single-source claims; state well-supported points plainly.
+In the synthesis, name the source only for disputed or single-source claims; state well-supported points plainly. A claim you list as unverified in Step 6 stays marked as unverified here too, however many takes agree on it.
 
 Length: as long as the topic needs and no longer. A short synthesis is fine when the takes mostly agree.
 
@@ -94,7 +94,7 @@ Format:
 
 # INPUT FORMAT
 
-A TOPIC and a set of TAKES, each labeled with a source name or identifier. Take them from the conversation, attached files, or whatever was passed when this skill was invoked. If the topic isn't stated, infer it from the takes and say so. If fewer than two takes are provided, ask for more.
+A TOPIC and a set of TAKES, each labeled with a source name or identifier. Take them from the conversation, attached files, or whatever was passed when this skill was invoked. If the topic isn't stated, infer it from the takes and say so. If the takes aren't labeled, call them Take 1, Take 2, … in the order given; never guess which model or author wrote them. If fewer than two takes are provided, ask for more.
 
 ---
 
