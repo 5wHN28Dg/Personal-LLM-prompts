@@ -24,7 +24,7 @@ Before extracting anything, read all provided materials and produce an audit rep
 - What each source says
 - Flag it as [CONFLICT — NEEDS USER RESOLUTION] — do not silently pick one version
 
-**Gaps detected**: Where information is incomplete (missing end dates, no quantification, vague outcomes, unexplained breaks of more than about 3 months between roles or studies), list each gap:
+**Gaps detected**: Where information is incomplete (missing end dates, no quantification, vague outcomes, unexplained breaks of more than about 3 months between roles or studies, or since the last one ended), list each gap:
 
 - What is missing
 - Where it appears
@@ -152,3 +152,4 @@ Take these from the conversation, attached files, or whatever was passed when th
 
 - Every resume version available, each labeled with its approximate date if known. At least one source of work history is required: a resume, a LinkedIn export, notes or a plain description in chat
 - Additional context not in the resumes: freelance work, projects, skills, experiences, explanations of gaps, anything the user wants on record (optional)
+- A previous master CV from this skill (optional): use it as the base. Keep its resolved values, [User correction]s, confirmed skills and open flags. Audit and merge only the new material, and apply any answers or resolutions the user brings (e.g. from tailor-resume) as in the update step of Phase 4
