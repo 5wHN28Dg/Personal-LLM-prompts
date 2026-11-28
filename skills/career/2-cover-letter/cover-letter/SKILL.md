@@ -21,8 +21,8 @@ Determine which outputs are needed. Read the JD's application instructions first
 
 This determines the exact output set:
 - Online portal, cover letter required, optional or wanted by me → Cover letter, plus answers to any written questions
-- Email (or both), no cover letter → Email body (compressed argument) + subject line
-- Email (or both), cover letter attached → Cover letter + email body (framing only) + subject line
+- Email (or both), no cover letter → Email body (compressed argument) + subject line, plus answers to any portal questions
+- Email (or both), cover letter attached → Cover letter + email body (framing only) + subject line, plus answers to any portal questions
 - Online portal, no cover letter wanted → Answers to any written questions; if there are none, nothing needed from this prompt
 
 If I asked for a cover letter and the method is unknown, write the letter and ask about the email afterwards. Otherwise, do not generate any output until the scenario is settled.
@@ -127,7 +127,7 @@ Tone: match the cover letter if both are produced.
 
 # Phase 4b: Portal Questions (if the portal asks any)
 
-Answer each question directly, in its first sentence. Stay within its stated limit (characters or words, whichever it gives), and count. With no limit, keep it to one short paragraph. The Rules for All Outputs apply in full. Use one specific example per answer. Don't paste the letter's sentences or the resume's bullets, and don't reuse the letter's example unless the question asks for it.
+Answer each question directly, in its first sentence. Stay within its stated limit (characters or words, whichever it gives), and count; characters include spaces. With no limit, keep it to one short paragraph. The Rules for All Outputs apply, but no greeting or sign-off. A why-this-company answer follows Phase 3 paragraph 3's rules. Use one specific example per answer. Don't paste the letter's sentences or the resume's bullets, and don't reuse the letter's example unless the question asks for it.
 
 ---
 
@@ -137,8 +137,8 @@ After all documents are drafted, run this check and report results:
 
 - Does any document contradict another or the resume (dates, titles, numbers, scope)?
 - Does the cover letter, email body or any portal answer repeat any bullet point from the resume verbatim or near-verbatim?
-- Is the same example used in both the email body and cover letter? 
-  (If so, flag — they should not cannibalize each other's content.)
+- Is the same example used in more than one document or portal answer? 
+  (If so, flag — they should not cannibalize each other's content, unless a question asks for it.)
 - Does the tone remain consistent across all documents?
 - Is the subject line specific enough to survive a full inbox?
 - Does every factual claim trace to an input? List any that don't.
