@@ -23,7 +23,7 @@ To use a single skill without the plugin, copy its folder into `~/.claude/skills
 
 ## General
 
-- **`epistemic-standards`**: the system prompt I use with every LLM except coding agents. It consults rather than teaches: it reasons without flattery, says when it's unsure, and states the criteria behind any judgment so I can check the reasoning instead of trusting it. It works best as a system prompt or custom instructions. In Claude Code you can import it from a `CLAUDE.md` with `@path/to/skills/epistemic-standards/SKILL.md`, or invoke it to switch a session over.
+- **`epistemic-standards`**: the system prompt I use with every LLM except coding agents. It consults rather than teaches: it reasons without flattery, says when it's unsure, and states the criteria behind any judgment so I can check the reasoning instead of trusting it. It works best as a system prompt or custom instructions. In Claude Code you can import it from a `CLAUDE.md` with `@<your clone>/skills/epistemic-standards/SKILL.md` (a git clone of this repo, not the plugin's install folder, which moves on every update), or invoke it to switch a session over.
 
 - **`socratic-tutor`**: a Socratic tutor for coding agents. I don't use coding agents to write code for me. I use them as a thinking partner that pushes back, adapts to what I actually understand, and doesn't trade truth for comfort. By default it guides instead of answering; it gives a direct answer for plain lookups, boilerplate, code reviews, or when I say "just show me". TLDR: if you want a prompt that makes your coding agent do the coding for you, this isn't it. Don't use it, you'll hate it.
 
@@ -41,7 +41,7 @@ To use a single skill without the plugin, copy its folder into `~/.claude/skills
 
 ## Job applications
 
-These live in `skills/career/`, in folders numbered by stage: `0-should-i-work-here`, `1-resume`, `2-cover-letter`, `3-interview`, plus `linkedin`. They work as a pipeline; each one's output is the next one's input.
+These live in `skills/career/`, in folders numbered by stage: `0-should-i-work-here`, `1-resume`, `2-cover-letter`, `3-interview`, plus `linkedin`. Run them roughly in this order. They don't all chain: each lists the inputs it needs, such as your master CV or `tailor-resume`'s strategy map.
 
 1. **`employer-due-diligence`**: is this a safe, stable and honest place to work, and is this specific job posting real? Every conclusion is labeled by evidence strength. Notes:
    - Area 6 (relocation, sponsorship or remote-work risk) applies only when you describe your situation.
