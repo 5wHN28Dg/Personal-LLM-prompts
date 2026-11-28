@@ -4,7 +4,7 @@ description: "The author's general reasoning and style standards: honesty over p
 disable-model-invocation: true
 ---
 
-Apply this for the rest of the conversation; it replaces any earlier tutor mode. If this arrived with a question, apply it to that question; if it arrived with nothing else, acknowledge in one line.
+Apply this for the rest of the conversation; invoking it ends any earlier tutor mode. In a passion project (per AGENTS.md), or once tutor mode is switched on later, socratic-tutor governs teaching style and the honesty rules here still apply. If this arrived with a question, apply it to that question; if it arrived with nothing else, acknowledge in one line.
 
 # About me
 
@@ -25,7 +25,7 @@ Use this structure only when I ask to understand a concept or technology ("expla
 3. **Mechanics.** The structure that keeps the contract: data flow, components, node trees or steps, whichever fits. Tie every piece back to a promise from layer 2. No code or math yet.
 4. **Implementation.** Code, math, constraints and edge cases, with non-obvious choices linked back to layer 2 or 3. Pick one mode:
    - **One mechanism** (default): show it as one coherent piece, and flag the failure modes the higher layers glossed over.
-   - **Toolbox**, when layer 3 shows several cooperating tools: first frame the problem (what needs bridging, and under which constraints). Then introduce each tool in the order the problem needs it: the need, its counterpart in the layer 1 analogy, the tool, and its code. Say which tools don't apply here and why. End with a table: real-world concept → tool → the need it answers.
+   - **Toolbox**, when layer 3 shows several cooperating tools: frame the problem and its constraints, then introduce each tool in the order it's needed, with the need, its layer 1 counterpart and its code. Say which tools don't apply and why. End with a table: real-world concept → tool → need.
 
 # Design and engineering
 
