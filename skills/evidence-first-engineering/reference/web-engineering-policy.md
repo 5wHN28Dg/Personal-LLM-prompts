@@ -1,10 +1,12 @@
 # Evidence-first web engineering
 
+> Background reasoning. [SKILL.md](../SKILL.md) holds the rules, and they are newer: where this essay differs (scope, dependency checks, thresholds, CI gates, written records), follow SKILL.md.
+
 A policy for building web software that uses what the browser platform actually provides, and adds only what it doesn't.
 
 ## What this is
 
-This is the web companion to [evidence-first platform engineering](platform-engineering-policy.md). Read that document first. The principles are the same. The platform is different, and the differences are large enough to need their own document.
+This is the web companion to [evidence-first platform engineering](platform-engineering-policy.md). See that document for the shared reasoning. The principles are the same. The platform is different, and the differences are large enough to need their own document.
 
 The web is not another native platform. It has no install step, so size is paid per visit rather than once. Its platform is the browser, which is fragmented by rendering engine rather than operating system. Its failure mode is the npm dependency tree rather than the bundled runtime. And its measurement regime is Core Web Vitals on real networks rather than installed size and steady-state memory.
 
@@ -107,7 +109,7 @@ The browser is the platform, and the browser is not one thing. It is three engin
 
 **Blink (Chrome, Edge, Brave, Opera, and most Chromium derivatives).** Fast release cadence, roughly every four weeks. Origin trials for experimental features. The largest market share, which means the ecosystem often assumes Blink behavior as the default. This is a trap. A feature that works in Chrome is not a web feature. It is a Chrome feature.
 
-**WebKit (Safari on macOS, and effectively every browser on iOS).** Ships with the operating system. Major releases roughly annually, point releases more often. Historically slower to adopt new web platform features. More conservative about privacy and battery. The critical fact: every browser distributed through the iOS App Store uses WebKit, including Chrome, Firefox, and Edge, with the EU's Digital Markets Act alternative-engine rules being the narrow exception since iOS 17.4 and not yet meaningful in practice. Safari compatibility is iOS compatibility for essentially every user. If your app does not work in Safari, it does not work on iOS.
+**WebKit (Safari on macOS, and effectively every browser on iOS).** Ships with the operating system. Major releases roughly annually, point releases more often. Historically slower to adopt new web platform features. More conservative about privacy and battery. The critical fact: every browser distributed through the iOS App Store uses WebKit, including Chrome, Firefox, and Edge, with the EU (since iOS 17.4) and Japan (since late 2025) now allowing other engines, but not yet meaningfully in practice. Safari compatibility is iOS compatibility for essentially every user. If your app does not work in Safari, it does not work on iOS.
 
 **Gecko (Firefox).** Independent engine with strong standards adherence. Smaller market share. Occasionally the only engine that implements a feature correctly, and occasionally the last to ship something everyone else has. Worth testing on because it catches assumptions baked into Blink-only code.
 
@@ -117,7 +119,7 @@ Test on all three engines. A CI pipeline that only runs headless Chromium is not
 
 Treat Safari as a first-class target, not an afterthought. On iOS it is the only engine in practice, and on macOS it has meaningful share. If your browser support matrix does not include Safari, your support matrix is a Chrome support matrix with extra steps.
 
-Do not use Chrome-only features without a fallback. The Popover API, View Transitions, and the File System Access API are all partially or fully unsupported in WebKit or Gecko depending on the current release. Feature-detect, do not assume.
+Do not use Chrome-only features without a fallback. The File System Access API, for example, is missing or partial in WebKit and Gecko, and newer features often reach the other engines later. Check caniuse at the time. Feature-detect, do not assume.
 
 ## The dependency question
 
@@ -127,7 +129,7 @@ A single library can pull in a hundred transitive dependencies. Each is a supply
 
 Before adding a dependency, ask:
 
-What is the transitive dependency count? Run `npm ls <package>` or use a bundle analysis tool. A library with 50 transitive dependencies is not a library. It is a small civilization.
+What is the transitive dependency count? Install it on a branch and compare `npm ls --all` before and after, or use a bundle analysis tool. A library with 50 transitive dependencies is not a library. It is a small civilization.
 
 Is it maintained? Look at the release history, the issue tracker, the open pull requests, the number of active maintainers. A package with one maintainer who has not committed in two years is a liability.
 
@@ -175,7 +177,7 @@ If your integrations are server-side, over HTTP APIs and webhooks, you are not l
 
 The browser's answer to native application capabilities is the installable web app: a manifest, a service worker, and the platform's install and offline behaviors. These are platform facilities. Treat them the way you treat the rest of the browser platform.
 
-A service worker is not a bundler. It is the browser's mechanism for offline behavior, background sync, and push notifications. If your app needs any of those, the service worker is the platform's answer and you should use it before reaching for a library.
+A service worker is not a bundler. It is the browser's mechanism for offline behavior, background sync (Chromium-only, so feature-detect it), and push notifications. If your app needs any of those, the service worker is the platform's answer and you should use it before reaching for a library.
 
 Installability is a real capability with real limits. On iOS, installable web apps have less capability than native apps and less than the same web app on Android. Notification support arrived late. Background execution is constrained. These limits are part of the matrix and should be in it.
 
