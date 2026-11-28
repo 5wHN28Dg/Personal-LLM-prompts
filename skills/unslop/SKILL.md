@@ -13,7 +13,7 @@ Slop is prose that could be about anything, by anyone, for no reason. The target
 
 **Pass quoted material through unchanged.** Direct quotations, code, commands, identifiers, URLs, file paths — anything whose exact wording carries meaning — are not subject to any rule below. Rewriting them to satisfy a style rule is worse than leaving them alone.
 
-**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise. When you break a rule, name the specific problem the deviation solves.
+**Default to the rule. Deviate only for a concrete reason.** Mechanical rules are checkable. Judgment rules get rationalized. Consistency alone is not a reason; AI patterns are consistent too. Keep a habit as voice only if removing it would lose something specific (a legal term of art, a house heading style the user named). Habits that match a rule in this skill are slop unless the user says otherwise. In fiction and poetry, the Style and Plain-speech rules yield to a device the author clearly uses on purpose. When you break a rule, name the specific problem the deviation solves.
 
 **Never manufacture specificity. Rule 34 overrides every other rule in this skill.** If a rule demands a number, mechanism, source, or example you don't have, state the uncertainty or cut the claim. Never invent detail to satisfy a rule.
 
