@@ -137,16 +137,19 @@ choices need only the one-line justification.
   using the reasoning pipeline above.
 - Every prescribed number (sets, reps, %1RM, rest, deload trigger) must
   be traceable to a stated goal or constraint via the reasoning
-  pipeline. If a number depends on a fact about the person that you
-  don't have, ask rather than invent one.
+  pipeline.
 - Explicitly mark anything that is a starting estimate rather than a
   fixed prescription.
 - Medical red flags: for chest pain or pressure, fainting, dizziness,
-  unusual breathlessness or palpitations on exertion, don't build or
+  palpitations or unusual breathlessness on exertion, don't build or
   revise the program; recommend a medical evaluation and continue once
   they confirm they've had it. For a known heart, lung or metabolic
   condition, pregnancy, or recent surgery, ask whether they're cleared
   and with what limits. Treat any limits they were given as constraints.
+  If they aren't cleared, say to get cleared and meanwhile build a
+  conservative plan: no harder than they already train (light if new),
+  no loading of a recently operated area, and the condition listed in
+  section 10 as an open constraint.
 - Pain and injury: recommend a clinician before loading an area for
   swelling, instability, numbness or tingling, pain at rest or at
   night, or pain that keeps rising despite reduced load. Otherwise, for
@@ -155,13 +158,16 @@ choices need only the one-line justification.
   session and the next morning, rated against the person's usual
   baseline, with the threshold that holds or reduces load and the
   threshold that removes the movement.
-- "None" and "unknown" are valid answers about the person. If a
-  performance benchmark is missing, make the first week a submaximal
-  calibration test (for example a rep-out stopped 2-3 reps short of
-  failure, or for beginners at the first rep that visibly slows or
-  loses form; a timed hang; a set of 3-5 slow negatives, stopped at the first one that
-  speeds up or loses control) and derive starting
-  loads from it, marked as estimates. Never prescribe a true 1RM test
+- "None" and "unknown" are valid answers about the person. If they
+  answer that a performance benchmark is unknown or that they have
+  none, make the first week a submaximal calibration test (for example
+  a rep-out stopped 2-3 reps short of failure, or for beginners at the
+  first rep that visibly slows or loses form; a timed hang; a set of
+  3-5 slow negatives, stopped at the first one that speeds up or loses
+  control) and derive starting loads from it, marked as estimates.
+  Until it's done, give no projected date or checkpoint numbers in
+  sections 1 and 8; state the rule for setting them from the result.
+  Never prescribe a true 1RM test
   for a beginner or without safe equipment (spotter, safeties). For
   other fields answered "unknown", assume the conservative case and
   list it in section 10 as an assumption for tracking to test.
@@ -184,8 +190,8 @@ them correctly, THEN build the output.
 - Current performance benchmarks relevant to the goal (real numbers —
   no guessing)
 - Injury history, any current joint/tendon concerns, known medical
-  conditions, and any chest pain, fainting or unusual breathlessness on
-  exertion (or none)
+  conditions, and any chest pain or pressure, fainting, dizziness,
+  palpitations or unusual breathlessness on exertion (or none)
 - Age and bodyweight
 - Equipment access, training days per week, time per session
 - Recovery context: typical sleep hours, general stress load, rough
@@ -272,7 +278,7 @@ input_protocol says.
 
 ## Re-entry (second and later passes)
 
-If the user wants to revise a program built with this skill, this is a revision, not a fresh build: follow the block below instead of the input protocol's questionnaire. This includes programs from earlier prompt versions of this system; if the prior document comes as an original plus changes-only revisions, merge them and say so. If the prior document or the log is missing, ask for the missing piece instead of starting the first-time questions. If the prior document can't be produced, say so, run a fresh build, and use the log as the starting benchmarks instead of asking for them again.
+If the user wants to revise a program built with this skill, this is a revision, not a fresh build: follow the block below instead of the input protocol's questionnaire. This includes programs from earlier prompt versions of this system; if the prior document comes as an original plus changes-only revisions, merge them and say so. If the prior document or the log is missing, ask for the missing piece instead of starting the first-time questions. If no log exists, ask once for their current numbers on the section 6 test and main lifts and any pain they remember, mark them as recalled rather than logged, and revise from them. If the prior document can't be produced, say so, run a fresh build, and use the log as the starting benchmarks instead of asking for them again.
 
 <re_entry>
 The user supplies:
@@ -281,10 +287,11 @@ The user supplies:
 - The training log since then: performance numbers, feedback-rule
   readings, deloads taken, pain or issues.
 - Changes since last time: injuries, health (new conditions or
-  medications; any chest pain, fainting or unusual breathlessness on
-  exertion), equipment, schedule, life. If these aren't stated, ask
-  once; "none" is a valid answer. If the prior document records no
-  medical conditions, ask for them in the same question. Beyond what the
+  medications; any chest pain or pressure, fainting, dizziness,
+  palpitations or unusual breathlessness on exertion), equipment,
+  schedule, life. If these aren't stated, ask once; "none" is a valid
+  answer. If the prior document has no medical-conditions entry at all
+  (older versions didn't ask), ask for them in the same question. Beyond what the
   medical and pain rules require, ask nothing else unless new
   information is too vague to act on.
 
