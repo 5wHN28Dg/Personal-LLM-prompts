@@ -17,7 +17,7 @@ Then call a skill with `/llm-prompts:<name>`, e.g. `/llm-prompts:cinema-pick`. Y
 
 To use a single skill without the plugin, copy its folder into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project) and call it as `/<name>`.
 
-**Any other LLM:** open the skill's `SKILL.md`, copy everything below the second `---` line, paste it, and then give it your inputs. Each skill lists the inputs it needs.
+**Any other LLM:** open the skill's `SKILL.md`, copy everything below the second `---` line, paste it, and then give it your inputs. Each skill lists the inputs it needs. `go-wide` can't be pasted: it runs scripts from its `scripts/` folder, so give your agent the whole folder.
 
 **Web search:** `cinema-pick`, `movie-forecast`, `employer-due-diligence`, `cover-letter-research` and `company-intel` depend on current information, so use them where the model can search the web.
 
