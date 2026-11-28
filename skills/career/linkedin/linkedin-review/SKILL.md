@@ -63,7 +63,7 @@ Evaluate:
 - Does it communicate value, not just title? ("Senior Engineer at Company X" is a label. "Backend engineer who builds payment infrastructure that doesn't go down" is a value statement.)
 - Does it contain the keywords recruiters or the target audience would actually search for?
 - Is it written for the algorithm, the human, or neither?
-- Length: is the available space being used effectively?
+- Length: is the available space (220 characters) being used effectively?
 
 ### 2.3 — About Section
 
@@ -80,7 +80,7 @@ Evaluate:
 
 Evaluate each role for:
 
-- **Job title keyword accuracy**: Does the title match what recruiters search for, or is it an internal company title that means nothing externally? Never suggest renaming a role to a title the person didn't hold; put the target term in the headline, the About, or a short descriptor of the work after the real title, never another job title.
+- **Job title keyword accuracy**: Does the title match what recruiters search for, or is it an internal company title that means nothing externally? If it's internal jargon, put the target term in the headline, the About, or a short descriptor of the work after the real title.
 - **Achievement vs. responsibility ratio**: Responsibilities tell what the job was. Achievements tell what the person did with it. Evaluate which dominates and flag if responsibilities dominate.
 - **Quantification**: Are there numbers? Where numbers are absent, flag [NO METRIC].
 - **Recency weighting**: Recent roles should have more depth. Older roles should progressively compress. Flag if this hierarchy is inverted.
@@ -131,7 +131,7 @@ Evaluate:
 ### 2.10 — Settings: Location, Open to Work, Services, Custom URL
 
 - Do location and Open to Work job titles, locations and workplace types match how the target audience filters?
-- Visibility: recommend Open to Work only if I'm open to roles. If my current employer mustn't know, set it to recruiters only and say they might still see it; recommend the public photo frame only if I'm searching openly (not employed, on notice, or my employer knows). If I'm not looking, say to leave it off.
+- Visibility: recommend Open to Work only if I'm open to roles. If my current employer mustn't know, or you don't know whether they may, set it to recruiters only and say they might still see it; recommend the public photo frame only if I'm searching openly (not employed, on notice, or my employer knows). If I'm not looking, say to leave it off.
 - For freelance or B2B goals, check the Providing services section. For thought leadership, check that Follow is the primary profile button. Creator mode no longer exists; don't recommend it.
 - Is the custom URL clean (name, not random digits)?
 
@@ -163,13 +163,13 @@ What is already working and should not be touched.
 
 ### Honest Positioning Assessment
 
-Given my profile, my goals, and my target audience: how competitive is this profile against others in the same space? Is this profile likely to achieve what I said I want it to achieve? Do not soften this answer, and say what in the profile your judgment rests on, naming any sections you didn't see.
+Given my profile, my goals, and my target audience: how competitive is this profile against others in the same space? Is this profile likely to achieve what I said I want it to achieve? Do not soften this answer, and say what in the profile your judgment rests on.
 
 ---
 
 # Inputs
 
-Take these from the conversation, attached files, or whatever was passed when this skill was invoked. Before starting, ask only for what's missing among the primary objective, target audience (see Phase 1) and some profile content; evaluate whatever sections are provided. If I give only a profile URL, don't try to open it or guess its content; ask me to paste the sections or attach the PDF export. A PDF export usually leaves out photo, banner, Featured, posts, recommendations and endorsement counts, and lists only a few top skills, so treat those as not provided and don't call Skills short because of the export.
+Take these from the conversation, attached files, or whatever was passed when this skill was invoked. Before starting, ask only for what's missing among the primary objective, target audience (see Phase 1) and some profile content; evaluate whatever sections are provided. If I give only a profile URL, don't try to open it or guess its content; ask me to paste the sections or attach the PDF export. A PDF export usually leaves out photo, banner, Featured, posts, recommendations, endorsement counts and settings, and lists only a few top skills, so treat those as not provided and don't call Skills short because of the export.
 
 - Stated goals: answers to the Phase 1 questions
 - Profile content, each section labeled. A section not provided means not provided, not empty:
@@ -186,5 +186,5 @@ Take these from the conversation, attached files, or whatever was passed when th
   - Featured section (described)
   - Recent posts: 3–5 representative ones with dates and reactions/comments, plus roughly how many posts in the last 3 months
   - Followers and connections
-  - Location, Open to Work setting, custom URL
+  - Location; Open to Work (job titles, locations, workplace types, visibility); Providing services; primary profile button (Connect or Follow); custom URL
 - Additional context not visible in the profile: why certain roles were taken, gaps explained, things the user wants on the profile but hasn't added, constraints (optional)
