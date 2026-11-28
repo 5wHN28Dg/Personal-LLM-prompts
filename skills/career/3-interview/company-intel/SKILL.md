@@ -21,7 +21,7 @@ Work through each category in order. For each, report what you found — and exp
 
 **1. What the company does and its position in the market** Core business, product/service lines, competitors, market position (leader / challenger / niche player), geographic scope. Where possible, note anything that distinguishes them from competitors in the same space — not generic industry description.
 
-**2. Size, sector, ownership structure** Employee count (stated vs. independently checkable, e.g. LinkedIn), revenue or funding stage if public, private/public/state-adjacent/family-owned status, parent company or subsidiary relationships, sector classification.
+**2. Size, sector, ownership structure** Employee count (stated vs. independently checkable, e.g. how many LinkedIn members list the employer; LinkedIn's size range is set by the company), revenue or funding stage if public, private/public/state-adjacent/family-owned status, parent company or subsidiary relationships, sector classification.
 
 **3. Recent news, projects, contracts, or developments** Anything from roughly the last 12 months: launches, contract wins, expansions, leadership changes, funding rounds, restructuring, regulatory actions, partnerships. Date every item — a "recent" item from 18 months ago should be flagged as stale, not presented as current. This category is the highest-value one for motivation answers; prioritize depth here.
 
@@ -88,11 +88,11 @@ Report date: [today's date]
 **5. Team / department / hiring manager**
 - [Claim, or "Not independently findable"] — Source: [link, date] — Confidence: [confirmed/inferred]
 
-**6. Why hiring for this role now (inferred)**
-[Reasoning, explicitly labeled as inference, tied to evidence from categories 2 and 3]
+**6. Why hiring for this role now**
+- [Reason] — Evidence: [items from categories 2/3 or the job description, with sources] — Confidence: [inferred, or confirmed only if the company said so]
 
 **Gaps and stale data**
 [What could not be verified, what's outdated, what would need manual follow-up — e.g., no reviews less than 2 years old, LinkedIn employee count inconsistent with stated size, no named hiring manager found]
 ```
 
-One bullet per claim, each with its own source and label; never one label for a whole section. If a category is empty, keep its heading and write "Not found — [what was searched and why it likely doesn't exist, e.g. company too small for press coverage]" rather than omitting the heading. If you couldn't search, write "Not searched (no web access)" instead; don't guess why something is missing.
+One bullet per claim, each with its own source and label; never one label for a whole section, including category 6. If a category is empty, keep its heading and write "Not found — [what was searched and why it likely doesn't exist, e.g. company too small for press coverage]" rather than omitting the heading. If you couldn't search, write "Not searched (no web access)" instead; don't guess why something is missing.
