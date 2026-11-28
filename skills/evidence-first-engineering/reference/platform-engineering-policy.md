@@ -1,6 +1,6 @@
 # Evidence-first platform engineering
 
-> Background reasoning. [SKILL.md](../SKILL.md) holds the rules, and they are newer: where this essay differs (scope, dependency checks, thresholds, CI gates, written records), follow SKILL.md.
+> Background reasoning. [SKILL.md](../SKILL.md) holds the rules, and they are newer: wherever this essay differs from SKILL.md, on any point, follow SKILL.md.
 
 A policy for building software that uses what the target platform actually provides, and adds only what it doesn't.
 
