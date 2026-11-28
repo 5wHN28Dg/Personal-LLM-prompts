@@ -1,10 +1,12 @@
 # Evidence-first web engineering
 
+> Background reasoning. [SKILL.md](../SKILL.md) holds the rules, and they are newer: wherever this essay differs from SKILL.md, on any point, follow SKILL.md.
+
 A policy for building web software that uses what the browser platform actually provides, and adds only what it doesn't.
 
 ## What this is
 
-This is the web companion to [evidence-first platform engineering](platform-engineering-policy.md). Read that document first. The principles are the same. The platform is different, and the differences are large enough to need their own document.
+This is the web companion to [evidence-first platform engineering](platform-engineering-policy.md). See that document for the shared reasoning. The principles are the same. The platform is different, and the differences are large enough to need their own document.
 
 The web is not another native platform. It has no install step, so size is paid per visit rather than once. Its platform is the browser, which is fragmented by rendering engine rather than operating system. Its failure mode is the npm dependency tree rather than the bundled runtime. And its measurement regime is Core Web Vitals on real networks rather than installed size and steady-state memory.
 
@@ -24,7 +26,7 @@ This policy assumes the target is a browser, and the browser is the platform. Ev
 
 **Accessibility is the argument that ends most debates.** The browser's form controls, link elements, and landmark elements come with screen reader support, keyboard navigation, focus management, high-contrast compatibility, and assistive technology integration for free. A `<div>` with `role="button"` does not. A custom date picker does not. Reaching for a library is often a way of avoiding the harder question of whether the platform element would work, and the cost is paid by users who depend on assistive technology. This applies even when the platform element is uglier or less flexible. Accessibility is a property of the platform's existing elements that you lose the moment you replace them.
 
-**Measure on the target.** Real devices, real networks, real users. Your development machine on fiber is not a target. Core Web Vitals, bundle size, parse time, and time to interactive. The numbers are per-visit, not per-install, and they matter more here than on native because the user pays them repeatedly.
+**Measure on the target.** Real devices, real networks, real users. Your development machine on fiber is not a target. Core Web Vitals, bundle size, parse time, and Total Blocking Time in the lab. The numbers are per-visit, not per-install, and they matter more here than on native because the user pays them repeatedly.
 
 **Measurement needs a decision rule, or it is trivia.** Before you start measuring, decide what counts as a regression. A workable default: bundle size must not grow without a stated justification in the pull request. Core Web Vitals must not regress past the "good" thresholds on real user monitoring. Pick thresholds that fit the project. A marketing site and a collaborative editor have different tolerances.
 
@@ -48,7 +50,7 @@ The feature must be available in every browser the app claims to support, or hav
 
 The feature must be standardized or on a standards track. Vendor-specific APIs behind flags are not platform-provided. Origin trials are a preview, not a guarantee. The question is not "does this work in the newest Chrome" but "will this work in the browsers my users actually have, for the next several years."
 
-The library must not ship its own rendering engine or virtual DOM that duplicates what the browser already does. React ships a runtime and a reconciliation layer. Preact ships a smaller one. Svelte compiles away at build time. These are different tradeoffs, and the runtime cost is paid on every first visit. A UI framework is not automatically forbidden, but it is not platform-provided either. It is a dependency that needs justification, and the justification is specific: the browser does not provide efficient state-to-DOM binding at scale, and writing that yourself is a security-sensitive job (see "A cost this policy imposes" below).
+The library must not ship its own rendering engine or virtual DOM that duplicates what the browser already does. React ships a runtime and a reconciliation layer. Preact ships a smaller one. Svelte compiles most of it away at build time and ships a small runtime. These are different tradeoffs, and the runtime cost is paid on every first visit. A UI framework is not automatically forbidden, but it is not platform-provided either. It is a dependency that needs justification, and the justification is specific: the browser does not provide efficient state-to-DOM binding at scale, and writing that yourself is a security-sensitive job (see "A cost this policy imposes" below).
 
 Vendor guidance has a churn rate, and you should weigh it. React was the answer. Then Next.js was the answer. Then Server Components were the answer. Then whatever the current recommendation is. Treat framework guidance the way the native document treats platform vendor guidance: as a signal that may be replaced within a few years, and price that risk into the decision.
 
@@ -84,16 +86,16 @@ Before selecting a framework or a bundler, construct a capability matrix for eac
 | Requirement            | Blink (Chrome, Edge) | WebKit (Safari, iOS) | Gecko (Firefox) | Notes                             |
 | ---------------------- | -------------------- | -------------------- | --------------- | --------------------------------- |
 | File picker            | Yes                  | Yes                  | Yes             |                                   |
-| File System Access     | Yes                  | Partial              | No              | Fallback required                 |
+| File System Access     | Yes                  | No                   | No              | Pickers only; OPFS works in all   |
 | Modal dialog           | Yes                  | Yes                  | Yes             |                                   |
 | Popover API            | Yes                  | Yes                  | Yes             | Feature-detect for older versions |
 | Native form validation | Yes                  | Yes                  | Yes             |                                   |
 | Web Animations         | Yes                  | Yes                  | Yes             |                                   |
-| View Transitions       | Yes                  | Partial              | Partial         | Fallback required                 |
+| View Transitions       | Yes                  | Yes                  | Partial         | Fallback required                 |
 | Container queries      | Yes                  | Yes                  | Yes             | Feature-detect for older versions |
 | Storage (IndexedDB)    | Yes                  | Yes                  | Yes             |                                   |
 | Service Workers        | Yes                  | Yes                  | Yes             | Feature-detect for older versions |
-| WebGPU                 | Yes                  | Partial              | Partial         | Fallback required                 |
+| WebGPU                 | Yes                  | Yes                  | Partial         | Safari 26+; fallback required     |
 
 Do not choose the framework, the bundler, or the deployment model until this matrix exists.
 
@@ -107,7 +109,7 @@ The browser is the platform, and the browser is not one thing. It is three engin
 
 **Blink (Chrome, Edge, Brave, Opera, and most Chromium derivatives).** Fast release cadence, roughly every four weeks. Origin trials for experimental features. The largest market share, which means the ecosystem often assumes Blink behavior as the default. This is a trap. A feature that works in Chrome is not a web feature. It is a Chrome feature.
 
-**WebKit (Safari on macOS, and effectively every browser on iOS).** Ships with the operating system. Major releases roughly annually, point releases more often. Historically slower to adopt new web platform features. More conservative about privacy and battery. The critical fact: every browser distributed through the iOS App Store uses WebKit, including Chrome, Firefox, and Edge, with the EU's Digital Markets Act alternative-engine rules being the narrow exception since iOS 17.4 and not yet meaningful in practice. Safari compatibility is iOS compatibility for essentially every user. If your app does not work in Safari, it does not work on iOS.
+**WebKit (Safari on macOS, and effectively every browser on iOS).** Ships with the operating system. Major releases roughly annually, point releases more often. Historically slower to adopt new web platform features. More conservative about privacy and battery. The critical fact: every browser distributed through the iOS App Store uses WebKit, including Chrome, Firefox, and Edge, with the EU (since iOS 17.4) and Japan (since late 2025) now allowing other engines, but not yet meaningfully in practice. Safari compatibility is iOS compatibility for essentially every user. If your app does not work in Safari, it does not work on iOS.
 
 **Gecko (Firefox).** Independent engine with strong standards adherence. Smaller market share. Occasionally the only engine that implements a feature correctly, and occasionally the last to ship something everyone else has. Worth testing on because it catches assumptions baked into Blink-only code.
 
@@ -117,7 +119,7 @@ Test on all three engines. A CI pipeline that only runs headless Chromium is not
 
 Treat Safari as a first-class target, not an afterthought. On iOS it is the only engine in practice, and on macOS it has meaningful share. If your browser support matrix does not include Safari, your support matrix is a Chrome support matrix with extra steps.
 
-Do not use Chrome-only features without a fallback. The Popover API, View Transitions, and the File System Access API are all partially or fully unsupported in WebKit or Gecko depending on the current release. Feature-detect, do not assume.
+Do not use Chrome-only features without a fallback. The File System Access API, for example, is missing or partial in WebKit and Gecko, and newer features often reach the other engines later. Check caniuse at the time. Feature-detect, do not assume.
 
 ## The dependency question
 
@@ -127,9 +129,9 @@ A single library can pull in a hundred transitive dependencies. Each is a supply
 
 Before adding a dependency, ask:
 
-What is the transitive dependency count? Run `npm ls <package>` or use a bundle analysis tool. A library with 50 transitive dependencies is not a library. It is a small civilization.
+What is the transitive dependency count? Install it on a branch with `--ignore-scripts`, so its install scripts don't run before you've vetted it, and compare `npm ls --all` before and after, or use a bundle analysis tool. A library with 50 transitive dependencies is not a library. It is a small civilization.
 
-Is it maintained? Look at the release history, the issue tracker, the open pull requests, the number of active maintainers. A package with one maintainer who has not committed in two years is a liability.
+Is it maintained? Look at the release history, the issue tracker, the open pull requests, the number of active maintainers. A package with one maintainer who has not committed in two years is a warning sign.
 
 Does it have a security response history? Check for past CVEs, how quickly they were addressed, and whether the maintainers have a stated security policy.
 
@@ -137,7 +139,7 @@ What is the license? MIT and Apache 2.0 are safe defaults. GPL and AGPL have dis
 
 Could you write the missing functionality yourself in fewer bytes than the dependency tree costs? This is the question the native document calls "is a small custom implementation maintainable." On the web the answer is often yes, because the platform provides so much and the library often wraps a thin layer around it.
 
-If the answers to these questions are not clearly positive, do not add the dependency. The cost of a small custom implementation is almost always less than the cost of a transitive tree you did not audit.
+If the answers are not clearly positive, weigh the warnings against the package's size and security exposure. For a small piece that isn't security-sensitive, custom code is often cheaper than a transitive tree you did not audit. Never hand-roll a parser for a standard format or your own cryptography.
 
 ## The framework question
 
@@ -149,11 +151,11 @@ For a static site, a blog, or a marketing page, the browser and a build step may
 
 For a small interactive widget or a progressive enhancement on an existing page, a small library like Preact, lit, or Alpine.js may be the right call. Or htmx if the interaction is mostly server-driven. These ship a fraction of the runtime cost of a full framework and handle most cases.
 
-For a real application with client-side state, routing, and a user session, a framework like React, Vue, Svelte, or Solid is a legitimate choice. Pick the one the team knows. The differences between them matter less than the differences between using one and not using one, and the runtime cost of all of them is comparable in the same order of magnitude.
+For a real application with client-side state, routing, and a user session, a framework like React, Vue, Svelte, or Solid is a legitimate choice. Pick the one the team knows. The differences between them matter less than the differences between using one and not using one, though their runtime sizes differ several-fold (see below).
 
-For an application that needs server rendering, routing, data fetching, and a build pipeline, a meta-framework like Next.js, Nuxt, SvelteKit, Remix, or Astro is often the right answer. These bundle a lot, and the justification is that they replace a lot of custom code you would otherwise write yourself.
+For an application that needs server rendering, routing, data fetching, and a build pipeline, a meta-framework like Next.js, Nuxt, SvelteKit, React Router (framework mode, formerly Remix), or Astro is often the right answer. These bundle a lot, and the justification is that they replace a lot of custom code you would otherwise write yourself.
 
-The key distinction is whether the framework ships a runtime. Svelte compiles away and ships almost nothing. React ships a runtime that runs on every page load. Preact ships a smaller one. Solid compiles differently. These are different tradeoffs, and the tradeoff matters more on the web than on native because it is paid on every visit.
+The key distinction is how much runtime the framework ships. Svelte compiles most of the work away and ships a small runtime. React ships a runtime that runs on every page load. Preact ships a smaller one. Solid compiles differently. These are different tradeoffs, and the tradeoff matters more on the web than on native because it is paid on every visit.
 
 The honest conclusion: for anything with meaningful client-side state, a framework is the expected endpoint. The browser provides declarative state management in the sense of custom elements and the platform's rendering model, but it does not provide efficient state-to-UI binding at scale, and writing that yourself is a security-sensitive job (see below). The framework question is not whether to use one, but which one and how much runtime you accept. Say that plainly instead of pretending the browser provides an alternative it doesn't.
 
@@ -175,7 +177,7 @@ If your integrations are server-side, over HTTP APIs and webhooks, you are not l
 
 The browser's answer to native application capabilities is the installable web app: a manifest, a service worker, and the platform's install and offline behaviors. These are platform facilities. Treat them the way you treat the rest of the browser platform.
 
-A service worker is not a bundler. It is the browser's mechanism for offline behavior, background sync, and push notifications. If your app needs any of those, the service worker is the platform's answer and you should use it before reaching for a library.
+A service worker is not a bundler. It is the browser's mechanism for offline behavior, background sync (Chromium-only, so feature-detect it), and push notifications. If your app needs any of those, the service worker is the platform's answer and you should use it before reaching for a library.
 
 Installability is a real capability with real limits. On iOS, installable web apps have less capability than native apps and less than the same web app on Android. Notification support arrived late. Background execution is constrained. These limits are part of the matrix and should be in it.
 
@@ -207,7 +209,7 @@ These are Google's thresholds. They are not laws of physics, but they are useful
 
 Measure with real user monitoring, not just lab data. Lighthouse on your laptop is not the same as a mid-range Android phone on a slow network. Use the Chrome User Experience Report (CrUX) if your site has enough traffic. Use a synthetic testing service like WebPageTest or Calibre for controlled comparisons.
 
-Bundle size matters. Every kilobyte of JavaScript is parsed, compiled, and executed on every first visit. The 170 KB compressed JavaScript threshold that web.dev recommends is a rough guideline, not a rule, but it is a useful anchor. Track it in CI. A pull request that grows the bundle by 50 KB needs a justification.
+Bundle size matters. Every kilobyte of JavaScript is parsed, compiled, and executed on every first visit. The 170 KB of compressed JavaScript that web.dev suggested in 2018 is a rough historical anchor, not a budget. Track bundle size in CI. A pull request that grows the bundle needs a justification.
 
 Measure on a mid-range Android device, not a high-end one. The median user's phone is slower than your development machine.
 
