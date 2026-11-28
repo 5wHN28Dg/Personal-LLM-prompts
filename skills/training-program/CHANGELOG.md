@@ -2,6 +2,10 @@
 
 Version history for humans; the skill doesn't load this file.
 
+## v4
+
+- **Safety and consistency fixes from a two-pass review.** Medical red flags (chest pain or pressure, fainting, dizziness, palpitations or breathlessness on exertion, heart or metabolic conditions, pregnancy, recent surgery) now pause the build: current exertional symptoms need a medical evaluation first, and known conditions are checked for clearance and limits, which become constraints; without clearance, the plan stays conservative and says to get cleared. Intake and re-entry ask about medical conditions and about the same exertional symptoms (including when revising an older document that lacks them), and the finished document carries a stop rule for red flags between passes. The clinician rule no longer says "only". Proximity to failure is now framed as mattering mainly for hypertrophy, not strength. Goals without a deadline use section 8's projected date as an estimate, and section 8 now dates its checkpoints. A calibration week runs only when the person says a benchmark is unknown, and no projected date or checkpoint is given until it's done. Re-entry without a log revises from recalled numbers. On re-entry, a reached or changed goal counts as a design change. The expert-persona paragraph is cut.
+
 ## v3
 
 - **Less shown work.** The reasoning pipeline is now a standard every recommendation must meet, written out in full only for design-layer decisions; the three-candidate comparison applies to primary movements only; layer labels come from the output sections; the self-audit reports findings, not the whole checklist. Same rigor, much shorter output.
