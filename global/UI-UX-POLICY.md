@@ -2,7 +2,7 @@
 
 My standing policy for the interfaces of everything I build: what each interface must do, how a change to it is checked, and how each product keeps getting better instead of only not getting worse. It applies to me and to any coding agent working on my projects, alongside my [AGENTS.md](AGENTS.md).
 
-Version 4.13 (2026-11-18). Changes: Appendix E.
+Version 4.14 (2026-11-29). Changes: Appendix E.
 
 ## Quick start
 
@@ -717,9 +717,14 @@ Fresh subagents, one after the other, not told what the author thinks; they are 
 
 1. **Blind pass:** given the change (its purpose and the diff), the evidence, the profile and this policy. It confirms the tier and records a result for each touched rule on each touched screen and platform.
 2. **Adversarial pass** (every tier; for tiers 0 and 1 limited to the touched rules, as 8.2 says): given the same plus the blind table, it tries to break the change: smallest and largest sizes, largest text, each theme, each input method alone, a screen reader, Arabic and hostile content, every state, offline, slow, interrupted, a first-time user, an expert in a hurry, a user who makes every mistake, and gaming of this policy (0.7). It may ask for missing evidence; until it's given, the rule is Not checked. It records at least one concrete thing it tried for each touched rule group.
-3. **After fixes:** a fresh subagent rechecks the failed rules and every rule the fix's screens touch, on new evidence. A fail stands until such a check clears it.
+3. **After fixes:** each run names the commit it reviewed. A fresh subagent rechecks, on evidence regenerated for every screen and platform it confirms the fixes can reach (through shared components, styles, strings, data or imports):
+   - the failed rules;
+   - the fix diff (from the commit the last run reviewed to the head, leaving out merges from the base branch except their conflict resolutions) against the rules the digest, or Appendix C's rows, name for that range; removed or reverted code touches the rules of what it removed;
+   - the tier: if the fixes raised it, both passes run again at the new tier, and that counts as a recheck.
 
-The reviewer, not the author, sets each fail's severity (9.5). The author may rebut a finding with evidence: a fresh adjudicator subagent gets only the finding, the rebuttal and the evidence. Its ruling settles severity, Advice findings and **judgement rules** (V1, V7, V13, A24, A28, W2, W4, C5, whose check is a judgement against the profile's intent order and experience intent): for those, the ruling and the images go on the owner-check list and gate the release, not the merge. I'm asked only if it can't decide. A fail of a Block rule with a measurable check is a correctness finding, so like security and data-loss findings it follows AGENTS.md: confirm it with a failing test (a UI test or evidence script that shows it), fix it, or stop and ask; an adjudicator can't clear it. An AI reviewer judges what it can perceive (images, trees, numbers, logs) and marks the rest Not checked; it never replaces my check (8.5) or watching users (8.6).
+   Unless the tier rose, it doesn't review the rest of the change again. A fail stands until such a check clears it. Fix commits hold only fixes; other work in them gets both full passes on that work, and hiding work there is gaming (0.7). A new finding outside that scope is fixed in this PR only if 9.1 makes it block the merge. Any fail 9.1 lets merge, in scope or not, becomes a tracked item (9.7), which isn't an unfixed confirmed problem for AGENTS.md's stop rule. At most two rechecks: if a fail that blocks the merge still stands after the second, or a fix would need a third, stop and ask me, as AGENTS.md says.
+
+The reviewer, not the author, sets each fail's severity (9.5). The author may rebut a finding with evidence: a fresh adjudicator subagent gets only the finding, the rebuttal and the evidence. Its ruling settles severity, Advice findings and **judgement rules** (V1, V7, V13, A24, A28, W2, W4, C5, whose check is a judgement against the profile's intent order and experience intent): for those, the ruling and the images go on the owner-check list and gate the release, not the merge. I'm asked only if it can't decide. A fail of a Block rule with a measurable check is a correctness finding, so like security and data-loss findings it follows AGENTS.md: confirm it with a failing test (a UI test or evidence script that shows it), fix it, or stop and ask; an adjudicator can't clear it, except that on a rebuttal it may rule it unreachable at severity 4 (9.1). An AI reviewer judges what it can perceive (images, trees, numbers, logs) and marks the rest Not checked; it never replaces my check (8.5) or watching users (8.6).
 
 **Canaries.** Once a quarter per live product, a script picks a past real fail at random (from closed `ux` issues), a subagent that won't review seeds it into a change in a detached worktree (`git worktree add --detach`, so no branch is created), and the normal generated review runs on it, pointed at a local diff and local evidence instead of a PR. Nothing is pushed or committed, and the worktree is removed when the run ends. A pass that misses it means the review brief needs fixing (1.6).
 
@@ -763,7 +768,7 @@ A full audit (every rule, every screen in the screen table, every platform, both
 
 A UI change merges (and, for tiers 2 and 3, is released) only when its tier's audit is done and:
 
-- no Block rule fails because of the change at severity 1 or 2 on any touched platform. A Block fail at severity 3 or 4 doesn't block the merge; it becomes a tracked item due by the next release, and the next change to the same screen is blocked while it's still open after that release (except the change that fixes it, other bug fixes, and emergency fixes, 8.7);
+- no Block rule fails because of the change at severity 1 or 2 on any touched platform. A Block fail at severity 3 or 4 doesn't block the merge; it becomes a tracked item due by the next release, and the next change to the same screen is blocked while it's still open after that release (except the change that fixes it, other bug fixes, and emergency fixes, 8.7). A severity-4 fail that no real input can reach (no user, standing fixture of the project (not one built to show this fail) or recorded statistic of the real data can produce it; the reviewer decides, or the adjudicator on a rebuttal) is tracked with no due date, never blocks, and needn't be fixed in the PR;
 - no fail of any rule, Advice included, is rated severity 1;
 - no Advice fail sits on a main task's path in a tier-2 or tier-3 change unless the change records a reason and the release by which it will be fixed;
 - every Block rule marked Not checked meets 9.3.
@@ -924,6 +929,7 @@ Which rules to read and check for each kind of change. Always add: the never-wai
 
 ## Appendix E. Changes
 
+- **4.14 (2026-11-29):** rechecks after fixes cover the failed rules, the fix diff on every screen it reaches, and the tier, not the whole change again; findings outside that scope that don't block become tracked items; unreachable severity-4 fails never block (9.1); at most two rechecks.
 - **4.13 (2026-11-18):** the release gate's held-out, L6 and TRAIN4 scopes; adoption without the hook-up starts no tier-2 work; one owner-check item per PR.
 - **4.12 (2026-11-18):** the release gate counts only the changes a release turns on; which of my duties gate the release and which run on schedules; T0 questions still block their change's merge; switch age counts from my OK.
 - **4.11 (2026-11-18):** Escape follows libadwaita on GNOME; every product's checked changes ship behind switches, so the owner budget can't deadlock a tagged release; the held-out search runs on the held-out part; D8 restores what it replaced; FILTER4 closes bypasses a child can do from settings by an allowlist default; one list of my duties; small fixes.
